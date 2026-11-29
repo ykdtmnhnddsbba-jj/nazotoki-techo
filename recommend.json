@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:01+09:00",
+ "generated_at": "2026-11-30T06:57+09:00",
  "months": [
   "2026-11",
   "2026-12",
@@ -21,7 +21,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/595d8655",
    "group": "時解 eScape cafe",
    "groups": [
@@ -55,7 +55,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": 0,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/32b450db",
    "group": "EFEX(エフェックス)",
    "groups": [
@@ -72,7 +72,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/5063be98",
    "group": "",
    "groups": []
@@ -87,7 +87,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/fab0a714",
    "group": "SCRAP",
    "groups": [
@@ -104,7 +104,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/a954a536",
    "group": "SCRAP",
    "groups": [
@@ -121,7 +121,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/13f804e6",
    "group": "不思議収集部",
    "groups": [
@@ -138,7 +138,7 @@
    "end": "2026-11-29",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/2d556dc0",
    "group": "よだかのレコード",
    "groups": [
@@ -365,6 +365,57 @@
    "group": "アットビ",
    "groups": [
     "アットビ"
+   ]
+  },
+  {
+   "contentId": "bc785aa5",
+   "title": "SCRAP",
+   "category": "hall",
+   "venue": "江南市地域交流センター",
+   "pref": "愛知県",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/bc785aa5",
+   "group": "pinto Lab",
+   "groups": [
+    "pinto Lab"
+   ]
+  },
+  {
+   "contentId": "73c502ae",
+   "title": "オオカミと飲もう!乾杯ワイワイ忘年会",
+   "category": "room",
+   "venue": "江南市地域交流センター",
+   "pref": "愛知県",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/73c502ae",
+   "group": "リドレイク",
+   "groups": [
+    "リドレイク"
+   ]
+  },
+  {
+   "contentId": "1c31be9c",
+   "title": "魔王様、引っ越し中に申し訳ありません!勇者がすぐそこに現れました!",
+   "category": "hall",
+   "venue": "江南市地域交流センター",
+   "pref": "愛知県",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/1c31be9c",
+   "group": "なぞねこ",
+   "groups": [
+    "なぞねこ"
    ]
   },
   {
@@ -636,6 +687,23 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
+   ]
+  },
+  {
+   "contentId": "0b995a09",
+   "title": "この水族館、なんか変。",
+   "category": "hall",
+   "venue": "竹島水族館",
+   "pref": "愛知県",
+   "start": "2027-01-23",
+   "end": "2027-01-30",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/0b995a09",
+   "group": "ウィーケン!",
+   "groups": [
+    "ウィーケン!"
    ]
   },
   {
@@ -1627,23 +1695,6 @@
    ]
   },
   {
-   "contentId": "3438b5ad",
-   "title": "Christmas",
-   "category": "room",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2020-11-21",
-   "end": null,
-   "permanent": true,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/3438b5ad",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
    "contentId": "86b0e77c",
    "title": "巨大不明生物の細胞を追跡せよ!!",
    "category": "field",
@@ -1755,40 +1806,6 @@
    "price": null,
    "playable": true,
    "url": "https://www.nazo.site/content/contents/5ac990ea",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "3467a8d5",
-   "title": "SIGNAL LOST",
-   "category": "room",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2021-05-19",
-   "end": null,
-   "permanent": true,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/3467a8d5",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "e1296581",
-   "title": "The Prison",
-   "category": "room",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2021-05-19",
-   "end": null,
-   "permanent": true,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/e1296581",
    "group": "SCRAP",
    "groups": [
     "SCRAP"
@@ -2640,23 +2657,6 @@
    "group": "Studio Escape",
    "groups": [
     "Studio Escape"
-   ]
-  },
-  {
-   "contentId": "332af48a",
-   "title": "謎のタワーマンションからの脱出",
-   "category": "room",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2022-12-15",
-   "end": null,
-   "permanent": true,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/332af48a",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
    ]
   },
   {
@@ -3914,7 +3914,7 @@
    "contentId": "713ebd09",
    "title": "キンダンの青-",
    "category": "cafe",
-   "venue": "謎解き生活 WAKASA&CO.BOOKS(わかさ&コミュニティ ブックス) 名古屋大須店",
+   "venue": "謎解き生活",
    "pref": "愛知県",
    "start": "2025-10-23",
    "end": null,
@@ -3931,8 +3931,8 @@
   {
    "contentId": "a5569f82",
    "title": "ユウワクの赤",
-   "category": "cafe",
-   "venue": "謎解き生活 WAKASA&CO.BOOKS(わかさ&コミュニティ ブックス) 名古屋大須店",
+   "category": "field",
+   "venue": "謎解き生活",
    "pref": "愛知県",
    "start": "2025-10-23",
    "end": null,
@@ -3993,23 +3993,6 @@
    "price": null,
    "playable": true,
    "url": "https://www.nazo.site/content/contents/440d575b",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "f933c18b",
-   "title": "ドラキュラ城からの脱出",
-   "category": "hall",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2025-11-20",
-   "end": null,
-   "permanent": true,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/f933c18b",
    "group": "SCRAP",
    "groups": [
     "SCRAP"
@@ -4633,7 +4616,7 @@
    "contentId": "cf645c5a",
    "title": "語りかける古書と呪われた部屋からの脱出",
    "category": "room",
-   "venue": "謎解き生活 WAKASA&CO.BOOKS(わかさ&コミュニティ ブックス) 名古屋大須店",
+   "venue": "謎解き生活",
    "pref": "愛知県",
    "start": "2026-06-25",
    "end": null,
