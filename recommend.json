@@ -1,201 +1,16 @@
 {
- "generated_at": "2026-11-30T06:57+09:00",
+ "generated_at": "2026-12-01T22:12+09:00",
  "months": [
-  "2026-11",
   "2026-12",
-  "2027-01"
+  "2027-01",
+  "2027-02"
  ],
  "window": [
-  "2026-11-01",
-  "2027-01-31"
+  "2026-12-01",
+  "2027-02-28"
  ],
  "source": "nazo.site+realdgame.jp",
  "items": [
-  {
-   "contentId": "595d8655",
-   "title": "謎解きハウスからの脱出",
-   "category": "room",
-   "venue": "時解 eScape cafe なんば店",
-   "pref": "大阪府",
-   "start": "2025-02-28",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/595d8655",
-   "group": "時解 eScape cafe",
-   "groups": [
-    "時解 eScape cafe"
-   ]
-  },
-  {
-   "contentId": "3efa4d00",
-   "title": "パズルルームからの脱出",
-   "category": "room",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2026-04-16",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/3efa4d00",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "32b450db",
-   "title": "オンダーン星人から地球を守れ!",
-   "category": "field",
-   "venue": "JERA park HEKINAN",
-   "pref": "愛知県",
-   "start": "2026-10-01",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": 0,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/32b450db",
-   "group": "EFEX(エフェックス)",
-   "groups": [
-    "EFEX(エフェックス)"
-   ]
-  },
-  {
-   "contentId": "5063be98",
-   "title": "最強剣豪決闘計画",
-   "category": "field",
-   "venue": "ひらかたパーク",
-   "pref": "大阪府",
-   "start": "2026-10-31",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/5063be98",
-   "group": "",
-   "groups": []
-  },
-  {
-   "contentId": "fab0a714",
-   "title": "夜の魔法学校からの脱出",
-   "category": "stadium",
-   "venue": "ナガシマスパーランド",
-   "pref": "三重県",
-   "start": "2026-11-14",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/fab0a714",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "a954a536",
-   "title": "昼の魔法遊園地と64匹の妖精",
-   "category": "field",
-   "venue": "ナガシマスパーランド",
-   "pref": "三重県",
-   "start": "2026-11-14",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/a954a536",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ]
-  },
-  {
-   "contentId": "13f804e6",
-   "title": "キオクセンター",
-   "category": "room",
-   "venue": "チマミレアトリエ",
-   "pref": "大阪府",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/13f804e6",
-   "group": "不思議収集部",
-   "groups": [
-    "不思議収集部"
-   ]
-  },
-  {
-   "contentId": "2d556dc0",
-   "title": "誰も知らない閉店後の旅行代理店からの脱出",
-   "category": "other",
-   "venue": "JTBエキマルシェ大阪店",
-   "pref": "大阪府",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/2d556dc0",
-   "group": "よだかのレコード",
-   "groups": [
-    "よだかのレコード"
-   ]
-  },
-  {
-   "contentId": "ffc23fbc",
-   "title": "交差する街の物語(ミステリー)  Aコース:「颯太篇」",
-   "category": "field",
-   "venue": "大阪ステーションシティ",
-   "pref": "大阪府",
-   "start": "2026-04-29",
-   "end": "2026-11-30",
-   "permanent": false,
-   "price": 1200,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/ffc23fbc",
-   "group": "よだかのレコード",
-   "groups": [
-    "よだかのレコード"
-   ]
-  },
-  {
-   "contentId": "c5b9d1c5",
-   "title": "交差する街の物語(ミステリー) Bコース 美月篇",
-   "category": "field",
-   "venue": "大阪ステーションシティ",
-   "pref": "大阪府",
-   "start": "2026-04-29",
-   "end": "2026-11-30",
-   "permanent": false,
-   "price": 1200,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/c5b9d1c5",
-   "group": "よだかのレコード",
-   "groups": [
-    "よだかのレコード"
-   ]
-  },
-  {
-   "contentId": "b4c2c446",
-   "title": "なんばマルイに眠る謎",
-   "category": "field",
-   "venue": "なんばマルイ",
-   "pref": "大阪府",
-   "start": "2026-09-01",
-   "end": "2026-11-30",
-   "permanent": false,
-   "price": 0,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/b4c2c446",
-   "group": "時解 eScape cafe",
-   "groups": [
-    "時解 eScape cafe"
-   ]
-  },
   {
    "contentId": "shop-疾風の追走からの脱出",
    "title": "疾風の追走からの脱出",
@@ -229,7 +44,8 @@
    "group": "EFEX(エフェックス)",
    "groups": [
     "EFEX(エフェックス)"
-   ]
+   ],
+   "official": "https://efex.co.jp/okazakijou-nazo2026/"
   },
   {
    "contentId": "5837478a",
@@ -246,7 +62,8 @@
    "group": "EscaPLUGGED",
    "groups": [
     "EscaPLUGGED"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "6bc150a3",
@@ -263,7 +80,8 @@
    "group": "EscaPLUGGED",
    "groups": [
     "EscaPLUGGED"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "af78e994",
@@ -280,7 +98,8 @@
    "group": "EscaPLUGGED",
    "groups": [
     "EscaPLUGGED"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "0efa6e64",
@@ -297,7 +116,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/conan2026/?utm_source=X&utm_medium=social&utm_campaign=reald_conan2026"
   },
   {
    "contentId": "3d5c28bb",
@@ -314,7 +134,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/conan2020/"
   },
   {
    "contentId": "0efa6e64",
@@ -331,7 +152,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/conan2026/?utm_source=X&utm_medium=social&utm_campaign=reald_conan2026"
   },
   {
    "contentId": "d8e6d65d",
@@ -348,7 +170,8 @@
    "group": "空空-karakara-",
    "groups": [
     "空空-karakara-"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "8cae6665",
@@ -365,7 +188,8 @@
    "group": "アットビ",
    "groups": [
     "アットビ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "bc785aa5",
@@ -382,7 +206,8 @@
    "group": "pinto Lab",
    "groups": [
     "pinto Lab"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "73c502ae",
@@ -399,7 +224,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "1c31be9c",
@@ -416,7 +242,8 @@
    "group": "なぞねこ",
    "groups": [
     "なぞねこ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "2bd6e752",
@@ -433,7 +260,8 @@
    "group": "Primalade(プライマレード)",
    "groups": [
     "Primalade(プライマレード)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "01ef8331",
@@ -450,7 +278,8 @@
    "group": "EFEX(エフェックス)",
    "groups": [
     "EFEX(エフェックス)"
-   ]
+   ],
+   "official": "https://efex.co.jp/tsuruma-nazo26/"
   },
   {
    "contentId": "d070cf09",
@@ -467,7 +296,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/dawn2026"
   },
   {
    "contentId": "82dc4819",
@@ -484,7 +314,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/dawn2026"
   },
   {
    "contentId": "85bbbd30",
@@ -501,7 +332,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/sekamajo/"
   },
   {
    "contentId": "85bbbd30",
@@ -518,7 +350,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/sekamajo/"
   },
   {
    "contentId": "a19584cd",
@@ -535,7 +368,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/chosenjo/"
   },
   {
    "contentId": "a19584cd",
@@ -552,7 +386,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/chosenjo/"
   },
   {
    "contentId": "91ab2a7c",
@@ -587,7 +422,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/fiesta_escape/"
   },
   {
    "contentId": "116a3be5",
@@ -604,7 +440,8 @@
    "group": "NoEscape",
    "groups": [
     "NoEscape"
-   ]
+   ],
+   "official": "https://noescape.co.jp/nazomemo/lp_world2/"
   },
   {
    "contentId": "e0bf36a9",
@@ -619,7 +456,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/e0bf36a9",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": "https://momotetsu-littleworld.game-system.jp/"
   },
   {
    "contentId": "02c78a2c",
@@ -636,7 +474,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/frieren2/"
   },
   {
    "contentId": "5e73e351",
@@ -653,7 +492,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/bokumaji/"
   },
   {
    "contentId": "61c3d104",
@@ -670,7 +510,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/star-detective-precure/?utm_source=X&utm_medium=social&utm_campaign=reald_star-detective-precure"
   },
   {
    "contentId": "d0b376ba",
@@ -687,7 +528,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "0b995a09",
@@ -704,7 +546,8 @@
    "group": "ウィーケン!",
    "groups": [
     "ウィーケン!"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "02c78a2c",
@@ -721,7 +564,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/frieren2/"
   },
   {
    "contentId": "ac07ea3e",
@@ -742,6 +586,24 @@
    "manual": true
   },
   {
+   "contentId": "61e50161",
+   "title": "静岡PARCO 最後の取材",
+   "category": "field",
+   "venue": "静岡PARCO",
+   "pref": "静岡県",
+   "start": "2026-12-04",
+   "end": "2027-01-31",
+   "permanent": false,
+   "price": 0,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/61e50161",
+   "group": "NAZO×NAZO劇団",
+   "groups": [
+    "NAZO×NAZO劇団"
+   ],
+   "official": "https://nazoxnazo.com/event/shizuokaparco/"
+  },
+  {
    "contentId": "b0f291d5",
    "title": "WORDEAL",
    "category": "hall",
@@ -756,7 +618,8 @@
    "group": "CrazyLemon",
    "groups": [
     "CrazyLemon"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "3f2b704c",
@@ -774,7 +637,8 @@
    "groups": [
     "CrazyLemon",
     "NoA"
-   ]
+   ],
+   "official": "https://escape.id/crazylemon-org/e-only-one/"
   },
   {
    "contentId": "a52767ea",
@@ -791,7 +655,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/janken-deathgame/"
   },
   {
    "contentId": "684d8588",
@@ -808,7 +673,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "777bcb84",
@@ -825,7 +691,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": "https://www.meijimura.com/lp/ranpo/events/#nazotoki"
   },
   {
    "contentId": "c9c8332c",
@@ -842,7 +709,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": "https://www.meijimura.com/lp/ranpo/events/#nazotoki"
   },
   {
    "contentId": "c10864ab",
@@ -859,7 +727,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "042f0a37",
@@ -876,7 +745,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "5d846530",
@@ -893,7 +763,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/promo/heart/?utm_source=x&utm_medium=new&utm_campaign=260605"
   },
   {
    "contentId": "593d91aa",
@@ -910,7 +781,26 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/space-museum/?utm_source=X&utm_medium=social&utm_campaign=share_space-museum"
+  },
+  {
+   "contentId": "89ae24a4",
+   "title": "謎特異点 FINAL 無間冤罪地獄からの脱出",
+   "category": "hall",
+   "venue": "リアル脱出ゲーム名古屋店",
+   "pref": "愛知県",
+   "start": "2027-02-04",
+   "end": "2027-02-28",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/89ae24a4",
+   "group": "SCRAP",
+   "groups": [
+    "SCRAP"
+   ],
+   "official": "https://realdgame.jp/s/fgo2026/"
   },
   {
    "contentId": "2201bb52",
@@ -927,7 +817,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/cthulhu2/?utm_source=X&utm_medium=social&utm_campaign=kaikin_cthulhu2"
   },
   {
    "contentId": "d9548b22",
@@ -944,7 +835,8 @@
    "group": "KAGENAZO",
    "groups": [
     "KAGENAZO"
-   ]
+   ],
+   "official": "https://kagenazo.com/1858/"
   },
   {
    "contentId": "65da4110",
@@ -961,7 +853,8 @@
    "group": "KAGENAZO",
    "groups": [
     "KAGENAZO"
-   ]
+   ],
+   "official": "https://kagenazo.com/1858/"
   },
   {
    "contentId": "947ee189",
@@ -978,7 +871,8 @@
    "group": "KAGENAZO",
    "groups": [
     "KAGENAZO"
-   ]
+   ],
+   "official": "https://kagenazo.com/1858/"
   },
   {
    "contentId": "9eb033bb",
@@ -995,7 +889,8 @@
    "group": "ピコン!",
    "groups": [
     "ピコン!"
-   ]
+   ],
+   "official": "https://p-con.iroawase.jp/hikonyan/"
   },
   {
    "contentId": "07292c02",
@@ -1012,7 +907,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/retry-maoujo/?utm_source=X&utm_medium=social&utm_campaign=reald_retry-maoujo"
   },
   {
    "contentId": "f0591463",
@@ -1029,7 +925,8 @@
    "group": "ミステリーキャッスル",
    "groups": [
     "ミステリーキャッスル"
-   ]
+   ],
+   "official": "https://www.city.shinshiro.lg.jp/kurashi/kokyo-kotsu/bus-nazotoki.html"
   },
   {
    "contentId": "0f6f10b3",
@@ -1046,7 +943,8 @@
    "group": "謎組",
    "groups": [
     "謎組"
-   ]
+   ],
+   "official": "https://nazotoki-project.com/hakone2023/"
   },
   {
    "contentId": "a8dcd4d1",
@@ -1063,7 +961,8 @@
    "group": "謎組",
    "groups": [
     "謎組"
-   ]
+   ],
+   "official": "https://dreamrecord.s3.ap-northeast-1.amazonaws.com/hakone2026/lp/index.html"
   },
   {
    "contentId": "3f178ba0",
@@ -1080,7 +979,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/event/redroom"
   },
   {
    "contentId": "18d34c0f",
@@ -1097,7 +997,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "620a6efd",
@@ -1114,7 +1015,8 @@
    "group": "たぬき探偵ジェリー (維新エンターテインメント)",
    "groups": [
     "たぬき探偵ジェリー (維新エンターテインメント)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e46643e7",
@@ -1131,7 +1033,8 @@
    "group": "マスタッシュ",
    "groups": [
     "マスタッシュ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e12d830a",
@@ -1148,7 +1051,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "b5a5cd72",
@@ -1165,7 +1069,8 @@
    "group": "ラジエル -Rasiel Library-",
    "groups": [
     "ラジエル -Rasiel Library-"
-   ]
+   ],
+   "official": "http://rsel.wp.xdomain.jp/archives/296"
   },
   {
    "contentId": "82c90df1",
@@ -1182,7 +1087,8 @@
    "group": "U&N",
    "groups": [
     "U&N"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "5b3b523c",
@@ -1199,7 +1105,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "32b1d204",
@@ -1216,7 +1123,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "32b1d204",
@@ -1233,7 +1141,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "12536ebf",
@@ -1250,7 +1159,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "12536ebf",
@@ -1267,7 +1177,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "60b3aa76",
@@ -1284,7 +1195,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "18c60da2",
@@ -1301,7 +1213,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "8690a0bc",
@@ -1318,7 +1231,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "73c29ad1",
@@ -1335,7 +1249,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://www.scrapmagazine.com/nazocomplex/events/nazocon/"
   },
   {
    "contentId": "04ce66d3",
@@ -1352,7 +1267,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "04ce66d3",
@@ -1369,7 +1285,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "72de4655",
@@ -1386,7 +1303,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "72de4655",
@@ -1403,7 +1321,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "2359608b",
@@ -1420,7 +1339,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "2359608b",
@@ -1437,7 +1357,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "05dfb915",
@@ -1454,7 +1375,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "5b3b523c",
@@ -1471,7 +1393,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "5b3b523c",
@@ -1488,7 +1411,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "79355b8a",
@@ -1505,7 +1429,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/osu_nazo/index.html"
   },
   {
    "contentId": "f946a470",
@@ -1522,7 +1447,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "7b4bae97",
@@ -1539,7 +1465,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": "https://huntersvillage.jp/quest/greenpark-santo"
   },
   {
    "contentId": "31d14e3b",
@@ -1556,7 +1483,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/naruto_boruto_chinomakigaiden_nazo/"
   },
   {
    "contentId": "213e3b87",
@@ -1573,7 +1501,8 @@
    "group": "takarush BLACK LABEL",
    "groups": [
     "takarush BLACK LABEL"
-   ]
+   ],
+   "official": "https://blacklabel.takarush.jp/promo/bokkanosato/"
   },
   {
    "contentId": "9d0f19ad",
@@ -1590,7 +1519,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/genba_sousa/"
   },
   {
    "contentId": "e1a922a7",
@@ -1607,7 +1537,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/crayonshinchan_nazo/"
   },
   {
    "contentId": "a3aaa582",
@@ -1624,7 +1555,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a3aaa582",
@@ -1641,7 +1573,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "d7f90e22",
@@ -1658,7 +1591,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://bit.ly/38lcI7l"
   },
   {
    "contentId": "377fd35d",
@@ -1675,7 +1609,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "377fd35d",
@@ -1692,7 +1627,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "86b0e77c",
@@ -1709,7 +1645,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/godzilla_nazo/"
   },
   {
    "contentId": "d7f90e22",
@@ -1726,7 +1663,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://bit.ly/38lcI7l"
   },
   {
    "contentId": "1aa94641",
@@ -1743,7 +1681,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/mystery_tower/"
   },
   {
    "contentId": "1968a436",
@@ -1758,7 +1697,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/1968a436",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": "https://koka.ninpou.jp/nazo.html"
   },
   {
    "contentId": "ffc83ae5",
@@ -1775,7 +1715,8 @@
    "group": "Studio Escape",
    "groups": [
     "Studio Escape"
-   ]
+   ],
+   "official": "https://www.studioescape.jp/products/for-queen-and-country"
   },
   {
    "contentId": "1aa94641",
@@ -1792,7 +1733,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/mystery_tower/"
   },
   {
    "contentId": "5ac990ea",
@@ -1809,7 +1751,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/kagidarake/"
   },
   {
    "contentId": "87b19d01",
@@ -1826,7 +1769,8 @@
    "group": "ラジエル -Rasiel Library-",
    "groups": [
     "ラジエル -Rasiel Library-"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "fc1f9028",
@@ -1843,7 +1787,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://goo.gl/kFmjKP"
   },
   {
    "contentId": "d7f90e22",
@@ -1860,7 +1805,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://bit.ly/38lcI7l"
   },
   {
    "contentId": "a000737a",
@@ -1877,7 +1823,8 @@
    "group": "hazの箱なぞ",
    "groups": [
     "hazの箱なぞ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4f1aaedd",
@@ -1894,7 +1841,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "b815f893",
@@ -1911,7 +1859,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "005109c7",
@@ -1928,7 +1877,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "bbfa3d5d",
@@ -1945,7 +1895,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "059aad9d",
@@ -1962,7 +1913,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "0abb0a5b",
@@ -1979,7 +1931,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "b5a5cd72",
@@ -1996,7 +1949,8 @@
    "group": "ラジエル -Rasiel Library-",
    "groups": [
     "ラジエル -Rasiel Library-"
-   ]
+   ],
+   "official": "http://rsel.wp.xdomain.jp/archives/296"
   },
   {
    "contentId": "3dcecb06",
@@ -2013,7 +1967,8 @@
    "group": "hazの箱なぞ",
    "groups": [
     "hazの箱なぞ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c744e28f",
@@ -2030,7 +1985,8 @@
    "group": "ラジエル -Rasiel Library-",
    "groups": [
     "ラジエル -Rasiel Library-"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e98bd6e0",
@@ -2047,7 +2003,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e98bd6e0",
@@ -2064,7 +2021,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "37777dd7",
@@ -2081,7 +2039,8 @@
    "group": "繭玉工房",
    "groups": [
     "繭玉工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "892225c4",
@@ -2098,7 +2057,8 @@
    "group": "NoEscape",
    "groups": [
     "NoEscape"
-   ]
+   ],
+   "official": "https://nazocafe.com/"
   },
   {
    "contentId": "c9635d0b",
@@ -2115,7 +2075,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/godzilla_zukan/"
   },
   {
    "contentId": "892225c4",
@@ -2132,7 +2093,8 @@
    "group": "NoEscape",
    "groups": [
     "NoEscape"
-   ]
+   ],
+   "official": "https://nazocafe.com/"
   },
   {
    "contentId": "a6a2e024",
@@ -2149,7 +2111,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e3ddac40",
@@ -2166,7 +2129,8 @@
    "group": "ゆうげん",
    "groups": [
     "ゆうげん"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "d18c483a",
@@ -2183,7 +2147,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "f290d146",
@@ -2200,7 +2165,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/event/maoujou2.html?utm_medium=email&utm_source=181122i"
   },
   {
    "contentId": "961f98e2",
@@ -2217,7 +2183,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/event/akatsuki_hands/"
   },
   {
    "contentId": "88eb1d53",
@@ -2234,7 +2201,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "92d57184",
@@ -2251,7 +2219,8 @@
    "group": "hazの箱なぞ",
    "groups": [
     "hazの箱なぞ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e12d830a",
@@ -2268,7 +2237,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4b7cc0d7",
@@ -2285,7 +2255,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e7a3099b",
@@ -2302,7 +2273,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e9ba66a0",
@@ -2319,7 +2291,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e9ba66a0",
@@ -2336,7 +2309,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e9ba66a0",
@@ -2353,7 +2327,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "d937c7ce",
@@ -2370,7 +2345,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/nazonokabe/"
   },
   {
    "contentId": "cd83f03c",
@@ -2387,7 +2363,8 @@
    "group": "謎猫奇譚",
    "groups": [
     "謎猫奇譚"
-   ]
+   ],
+   "official": "https://ohmi-nazotoki-railway.jp/2021/"
   },
   {
    "contentId": "a1002771",
@@ -2404,7 +2381,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c16c311c",
@@ -2421,7 +2399,8 @@
    "group": "フラップゼロα(team ZEPET)",
    "groups": [
     "フラップゼロα(team ZEPET)"
-   ]
+   ],
+   "official": "https://nazotoki-zepets.com/morinone2022/"
   },
   {
    "contentId": "3b020c00",
@@ -2438,7 +2417,8 @@
    "group": "ロボバコ(いっぺぃ)",
    "groups": [
     "ロボバコ(いっぺぃ)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "3d892ff8",
@@ -2455,7 +2435,8 @@
    "group": "よだかのレコード",
    "groups": [
     "よだかのレコード"
-   ]
+   ],
+   "official": "https://osaka-wheel.com/18tantei/"
   },
   {
    "contentId": "d18c483a",
@@ -2472,7 +2453,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a0b41098",
@@ -2489,7 +2471,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c1e175a8",
@@ -2504,7 +2487,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/c1e175a8",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": ""
   },
   {
    "contentId": "4fd94164",
@@ -2521,7 +2505,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/atami-godzilla/"
   },
   {
    "contentId": "a0b41098",
@@ -2538,7 +2523,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a0b41098",
@@ -2555,7 +2541,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4f6950ac",
@@ -2572,7 +2559,8 @@
    "group": "テクノNÂZO",
    "groups": [
     "テクノNÂZO"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "31a8c3ae",
@@ -2589,7 +2577,8 @@
    "group": "テクノNÂZO",
    "groups": [
     "テクノNÂZO"
-   ]
+   ],
+   "official": "https://www.technonaazo.com/cafe.html"
   },
   {
    "contentId": "c5e4eefd",
@@ -2606,7 +2595,8 @@
    "group": "テクノNÂZO",
    "groups": [
     "テクノNÂZO"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "b75544fe",
@@ -2623,7 +2613,8 @@
    "group": "御伽 otogi",
    "groups": [
     "御伽 otogi"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "284d92a9",
@@ -2640,7 +2631,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a9dd5f99",
@@ -2657,7 +2649,8 @@
    "group": "Studio Escape",
    "groups": [
     "Studio Escape"
-   ]
+   ],
+   "official": "https://www.studioescape.jp/products/madame-leclaire"
   },
   {
    "contentId": "a4cd4c54",
@@ -2674,7 +2667,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://www.scrapmagazine.com/nazobldg_kichijoji/events/chinbotsusen/"
   },
   {
    "contentId": "332af48a",
@@ -2691,7 +2685,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "f445d5e4",
@@ -2708,7 +2703,8 @@
    "group": "クロネコキューブ",
    "groups": [
     "クロネコキューブ"
-   ]
+   ],
+   "official": "https://www.blackcats-cube.jp/spaceport-nazo/"
   },
   {
    "contentId": "91f53f0a",
@@ -2725,7 +2721,8 @@
    "group": "謎猫奇譚",
    "groups": [
     "謎猫奇譚"
-   ]
+   ],
+   "official": "https://ohmi-nazotoki-railway.jp/2022/"
   },
   {
    "contentId": "9382ab66",
@@ -2742,7 +2739,8 @@
    "group": "たぬき探偵ジェリー (維新エンターテインメント)",
    "groups": [
     "たぬき探偵ジェリー (維新エンターテインメント)"
-   ]
+   ],
+   "official": "https://www.tanteijelly.com/owarai"
   },
   {
    "contentId": "6a981128",
@@ -2759,7 +2757,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "1bf35554",
@@ -2776,7 +2775,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c707dfea",
@@ -2793,7 +2793,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/snoopy/?utm_source=20191030_event&utm_medium=reald&utm_campaign=snoopy"
   },
   {
    "contentId": "eef9382b",
@@ -2810,7 +2811,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "18117f9a",
@@ -2827,7 +2829,8 @@
    "group": "なぞにゃ~ぞ",
    "groups": [
     "なぞにゃ~ぞ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "bfd79a35",
@@ -2844,7 +2847,8 @@
    "group": "KURAHA",
    "groups": [
     "KURAHA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "355d1ad6",
@@ -2861,7 +2865,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "355d1ad6",
@@ -2878,7 +2883,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "355d1ad6",
@@ -2895,7 +2901,8 @@
    "group": "きまぐれボックス",
    "groups": [
     "きまぐれボックス"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4427f65f",
@@ -2912,7 +2919,8 @@
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
-   ]
+   ],
+   "official": "https://nazoxnazo.com/biwakovalley/"
   },
   {
    "contentId": "80801771",
@@ -2929,7 +2937,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "8ae4e8fd",
@@ -2946,7 +2955,8 @@
    "group": "Studio Escape",
    "groups": [
     "Studio Escape"
-   ]
+   ],
+   "official": "https://www.studioescape.jp/products/shadow-zen"
   },
   {
    "contentId": "79d925ae",
@@ -2963,7 +2973,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "79d925ae",
@@ -2980,7 +2991,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c38c437f",
@@ -2998,7 +3010,8 @@
    "groups": [
     "CubeFactory",
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "f6217f5e",
@@ -3015,7 +3028,8 @@
    "group": "hazの箱なぞ",
    "groups": [
     "hazの箱なぞ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "79bdc110",
@@ -3032,7 +3046,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": "https://nazoad.com/event/genius_cafe/"
   },
   {
    "contentId": "79bdc110",
@@ -3049,7 +3064,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": "https://nazoad.com/event/genius_cafe/"
   },
   {
    "contentId": "79bdc110",
@@ -3066,7 +3082,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": "https://nazoad.com/event/genius_cafe/"
   },
   {
    "contentId": "dd9d2c8e",
@@ -3083,7 +3100,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "295ef35c",
@@ -3100,7 +3118,8 @@
    "group": "Toy×ボーズ",
    "groups": [
     "Toy×ボーズ"
-   ]
+   ],
+   "official": "https://toyboze.wixsite.com/home/fushimiinariurasandonazo"
   },
   {
    "contentId": "2eab6188",
@@ -3118,7 +3137,8 @@
    "groups": [
     "SCRAP",
     "よだかのレコード"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/tensura/"
   },
   {
    "contentId": "2eab6188",
@@ -3136,7 +3156,8 @@
    "groups": [
     "SCRAP",
     "よだかのレコード"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/tensura/"
   },
   {
    "contentId": "da35a8a7",
@@ -3151,7 +3172,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/da35a8a7",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": "https://t.co/vZ8lqEa7H2"
   },
   {
    "contentId": "c8639f9d",
@@ -3168,7 +3190,8 @@
    "group": "フラップゼロα(team ZEPET)",
    "groups": [
     "フラップゼロα(team ZEPET)"
-   ]
+   ],
+   "official": "https://nazotoki-zepets.com/vison-nazo/"
   },
   {
    "contentId": "5dac5406",
@@ -3185,7 +3208,8 @@
    "group": "いっぺい",
    "groups": [
     "いっぺい"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "ce9effcd",
@@ -3202,7 +3226,8 @@
    "group": "ミステリージャック",
    "groups": [
     "ミステリージャック"
-   ]
+   ],
+   "official": "https://www.mystery-jack.com/cafenazo-mother-present-info"
   },
   {
    "contentId": "73cf18bc",
@@ -3219,7 +3244,8 @@
    "group": "よだかのレコード",
    "groups": [
     "よだかのレコード"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "f7b99580",
@@ -3236,7 +3262,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://tokitokiescape.com/sp/riddle.html"
   },
   {
    "contentId": "f7b99580",
@@ -3253,7 +3280,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://tokitokiescape.com/sp/riddle.html"
   },
   {
    "contentId": "b7b79841",
@@ -3270,7 +3298,8 @@
    "group": "エスケープトラップ",
    "groups": [
     "エスケープトラップ"
-   ]
+   ],
+   "official": "https://escapetrap.my.canva.site/fashion-resume-website-in-dark-gray-and-yellow-simple-dark-style"
   },
   {
    "contentId": "9679c072",
@@ -3287,7 +3316,8 @@
    "group": "たぬき探偵ジェリー (維新エンターテインメント)",
    "groups": [
     "たぬき探偵ジェリー (維新エンターテインメント)"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "0419dbb2",
@@ -3304,7 +3334,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/beat_tower/"
   },
   {
    "contentId": "0419dbb2",
@@ -3321,7 +3352,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/beat_tower/"
   },
   {
    "contentId": "8c75b130",
@@ -3338,7 +3370,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4cc9796b",
@@ -3355,7 +3388,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "cace3801",
@@ -3372,7 +3406,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/prison"
   },
   {
    "contentId": "f56b2ec0",
@@ -3389,7 +3424,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "f56b2ec0",
@@ -3406,7 +3442,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "434ec6ba",
@@ -3423,7 +3460,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/sumuie"
   },
   {
    "contentId": "36fdfa11",
@@ -3440,7 +3478,8 @@
    "group": "タカラッシュ",
    "groups": [
     "タカラッシュ"
-   ]
+   ],
+   "official": "https://huntersvillage.jp/quest/scmaglev2024"
   },
   {
    "contentId": "08be862d",
@@ -3457,7 +3496,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/item/"
   },
   {
    "contentId": "c7ed4fa0",
@@ -3474,7 +3514,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://biwako-sauna.com/#sanazo"
   },
   {
    "contentId": "827720f7",
@@ -3491,7 +3532,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://biwako-sauna.com/#sanazo"
   },
   {
    "contentId": "79ee3589",
@@ -3508,7 +3550,8 @@
    "group": "リドレイク",
    "groups": [
     "リドレイク"
-   ]
+   ],
+   "official": "https://biwako-sauna.com/#sanazo"
   },
   {
    "contentId": "c149c0cf",
@@ -3525,7 +3568,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realstealthgame.jp/s/hirapa2025/"
   },
   {
    "contentId": "bfa4f9e8",
@@ -3542,7 +3586,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "d265be39",
@@ -3559,7 +3604,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "d265be39",
@@ -3576,7 +3622,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "816dca64",
@@ -3593,7 +3640,8 @@
    "group": "Luna Spell",
    "groups": [
     "Luna Spell"
-   ]
+   ],
+   "official": "https://www.lunaspell.online/"
   },
   {
    "contentId": "2e4a21d4",
@@ -3610,7 +3658,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/magnolia/"
   },
   {
    "contentId": "3953fc09",
@@ -3627,7 +3676,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/kitte-osaka/?utm_source=twitter&utm_medium=social&utm_campaign=reald_kitte-osaka"
   },
   {
    "contentId": "60b3aa76",
@@ -3644,7 +3694,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "18c60da2",
@@ -3661,7 +3712,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "8690a0bc",
@@ -3678,7 +3730,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/304"
   },
   {
    "contentId": "4dac2e23",
@@ -3693,7 +3746,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/4dac2e23",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": ""
   },
   {
    "contentId": "4dac2e23",
@@ -3708,7 +3762,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/4dac2e23",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": ""
   },
   {
    "contentId": "403e603d",
@@ -3725,7 +3780,8 @@
    "group": "たぬき探偵ジェリー (維新エンターテインメント)",
    "groups": [
     "たぬき探偵ジェリー (維新エンターテインメント)"
-   ]
+   ],
+   "official": "https://www.tanteijelly.com/kouzan"
   },
   {
    "contentId": "08be862d",
@@ -3742,7 +3798,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/item/"
   },
   {
    "contentId": "85b841a8",
@@ -3757,7 +3814,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/85b841a8",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": ""
   },
   {
    "contentId": "85b841a8",
@@ -3772,7 +3830,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/85b841a8",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": ""
   },
   {
    "contentId": "a374ab94",
@@ -3789,7 +3848,8 @@
    "group": "Luna Spell",
    "groups": [
     "Luna Spell"
-   ]
+   ],
+   "official": "https://www.lunaspell.online/"
   },
   {
    "contentId": "bfa4f9e8",
@@ -3806,7 +3866,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "bfa4f9e8",
@@ -3823,7 +3884,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "cddec693",
@@ -3840,7 +3902,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/ajito/kyoto/event/puzzleroom2.html"
   },
   {
    "contentId": "2f596989",
@@ -3857,7 +3920,8 @@
    "group": "なぞねこ",
    "groups": [
     "なぞねこ"
-   ]
+   ],
+   "official": "https://nazoneko.jp/boadgame/"
   },
   {
    "contentId": "2f596989",
@@ -3874,7 +3938,8 @@
    "group": "なぞねこ",
    "groups": [
     "なぞねこ"
-   ]
+   ],
+   "official": "https://nazoneko.jp/boadgame/"
   },
   {
    "contentId": "c72415f7",
@@ -3891,7 +3956,8 @@
    "group": "なぞねこ",
    "groups": [
     "なぞねこ"
-   ]
+   ],
+   "official": "https://nazoneko.jp/boadgame/"
   },
   {
    "contentId": "c72415f7",
@@ -3908,7 +3974,8 @@
    "group": "なぞねこ",
    "groups": [
     "なぞねこ"
-   ]
+   ],
+   "official": "https://nazoneko.jp/boadgame/"
   },
   {
    "contentId": "713ebd09",
@@ -3926,7 +3993,8 @@
    "groups": [
     "WAKASA & CO.",
     "KAGENAZO"
-   ]
+   ],
+   "official": "https://www.wakasa.jp/np/mystery_letter/"
   },
   {
    "contentId": "a5569f82",
@@ -3944,7 +4012,8 @@
    "groups": [
     "WAKASA & CO.",
     "KAGENAZO"
-   ]
+   ],
+   "official": "https://www.wakasa.jp/np/mystery_letter/"
   },
   {
    "contentId": "894e23ce",
@@ -3979,7 +4048,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "440d575b",
@@ -3996,7 +4066,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/event/tokidokikanshiin.html"
   },
   {
    "contentId": "3b922fab",
@@ -4013,7 +4084,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://tokitokiescape.com/uwasa/"
   },
   {
    "contentId": "04063e8c",
@@ -4030,7 +4102,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "eae2e8d1",
@@ -4047,7 +4120,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4220374d",
@@ -4064,7 +4138,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "2a957e48",
@@ -4081,7 +4156,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "aaac0fe8",
@@ -4098,7 +4174,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e7f619db",
@@ -4115,7 +4192,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "c93adc35",
@@ -4132,7 +4210,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/maboroshi"
   },
   {
    "contentId": "1e589b31",
@@ -4149,7 +4228,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "8963d1e4",
@@ -4166,7 +4246,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "ca38a81c",
@@ -4183,7 +4264,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a26f5e50",
@@ -4200,7 +4282,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "7a1bfda7",
@@ -4217,7 +4300,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "849f4691",
@@ -4234,7 +4318,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/draw.html"
   },
   {
    "contentId": "515e3189",
@@ -4251,7 +4336,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://www.scrapmagazine.com/news/little_mystery_tower/"
   },
   {
    "contentId": "515e3189",
@@ -4268,7 +4354,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://www.scrapmagazine.com/news/little_mystery_tower/"
   },
   {
    "contentId": "15875cc9",
@@ -4285,7 +4372,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/reveal.html"
   },
   {
    "contentId": "f0cddd5f",
@@ -4302,7 +4390,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "e5bc5408",
@@ -4319,7 +4408,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/kyoto-yakata/"
   },
   {
    "contentId": "48cdb49d",
@@ -4336,7 +4426,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/doutonborimatiaruki"
   },
   {
    "contentId": "403e603d",
@@ -4353,7 +4444,8 @@
    "group": "たぬき探偵ジェリー (維新エンターテインメント)",
    "groups": [
     "たぬき探偵ジェリー (維新エンターテインメント)"
-   ]
+   ],
+   "official": "https://www.tanteijelly.com/kouzan"
   },
   {
    "contentId": "db8e448c",
@@ -4370,7 +4462,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/nazomenu/constellation/"
   },
   {
    "contentId": "da073a9b",
@@ -4387,7 +4480,8 @@
    "group": "takarush BLACK LABEL",
    "groups": [
     "takarush BLACK LABEL"
-   ]
+   ],
+   "official": "https://huntersvillage.jp/promo/villageizukogen/"
   },
   {
    "contentId": "e62b1ec0",
@@ -4404,7 +4498,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": "https://nazoad.com/event/nazoadbox/"
   },
   {
    "contentId": "e62b1ec0",
@@ -4421,7 +4516,8 @@
    "group": "ナゾトキアドベンチャー",
    "groups": [
     "ナゾトキアドベンチャー"
-   ]
+   ],
+   "official": "https://nazoad.com/event/nazoadbox/"
   },
   {
    "contentId": "39f67bc0",
@@ -4438,7 +4534,8 @@
    "group": "takarush BLACK LABEL",
    "groups": [
     "takarush BLACK LABEL"
-   ]
+   ],
+   "official": "https://huntersvillage.jp/quest/bokkanosato2lapo"
   },
   {
    "contentId": "8a5578e1",
@@ -4455,7 +4552,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/judge.html"
   },
   {
    "contentId": "aff7ede1",
@@ -4473,7 +4571,8 @@
    "groups": [
     "NANICA",
     "Hydra"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/trace.html"
   },
   {
    "contentId": "cdfbdf0d",
@@ -4490,7 +4589,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "cdfbdf0d",
@@ -4507,7 +4607,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "307d0810",
@@ -4524,7 +4625,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/albatross/"
   },
   {
    "contentId": "dd4099ad",
@@ -4541,7 +4643,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "031a7512",
@@ -4558,7 +4661,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://mysterycircus.jp/events/13434"
   },
   {
    "contentId": "0c5b1fb7",
@@ -4575,7 +4679,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "http://realdgame.jp/event/antique.html"
   },
   {
    "contentId": "27878986",
@@ -4592,7 +4697,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "fe7d8520",
@@ -4610,7 +4716,8 @@
    "groups": [
     "AporiQ",
     "からのもぬけ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "cf645c5a",
@@ -4628,7 +4735,8 @@
    "groups": [
     "WAKASA & CO.",
     "KAGENAZO"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "4e750cfb",
@@ -4645,7 +4753,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/nazomenu/bomber/"
   },
   {
    "contentId": "39a1909c",
@@ -4662,7 +4771,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/spymmb/"
   },
   {
    "contentId": "39a1909c",
@@ -4679,7 +4789,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/spymmb/"
   },
   {
    "contentId": "91a1c489",
@@ -4696,7 +4807,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/oracle.html?utm_source=x&utm_medium=new&utm_campaign=260708"
   },
   {
    "contentId": "1d3c5680",
@@ -4713,7 +4825,8 @@
    "group": "ナゾトキ番長",
    "groups": [
     "ナゾトキ番長"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "94a0563d",
@@ -4730,7 +4843,8 @@
    "group": "AporiQ",
    "groups": [
     "AporiQ"
-   ]
+   ],
+   "official": "https://fuan-nazotoki.aporiq.com/info"
   },
   {
    "contentId": "1e589b31",
@@ -4747,7 +4861,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "8963d1e4",
@@ -4764,7 +4879,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "ca38a81c",
@@ -4781,7 +4897,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a26f5e50",
@@ -4798,7 +4915,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "db8e448c",
@@ -4815,7 +4933,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/nazomenu/constellation/"
   },
   {
    "contentId": "4e750cfb",
@@ -4832,7 +4951,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/nazomenu/bomber/"
   },
   {
    "contentId": "7a1bfda7",
@@ -4849,7 +4969,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "08361d00",
@@ -4866,7 +4987,8 @@
    "group": "SCRAP",
    "groups": [
     "SCRAP"
-   ]
+   ],
+   "official": "https://realdgame.jp/s/ninjayashiki/"
   },
   {
    "contentId": "828b1d66",
@@ -4881,7 +5003,8 @@
    "playable": true,
    "url": "https://www.nazo.site/content/contents/828b1d66",
    "group": "",
-   "groups": []
+   "groups": [],
+   "official": "https://prtimes.jp/main/html/rd/p/000000006.000149824.html"
   },
   {
    "contentId": "b7a1cab0",
@@ -4898,7 +5021,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "eef9382b",
@@ -4915,7 +5039,8 @@
    "group": "かえりみち工房",
    "groups": [
     "かえりみち工房"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "18208f6c",
@@ -4932,7 +5057,8 @@
    "group": "ミステリーキャッスル",
    "groups": [
     "ミステリーキャッスル"
-   ]
+   ],
+   "official": "https://www.okuminavi.jp/event/detail/1439/"
   },
   {
    "contentId": "7d3909af",
@@ -4949,7 +5075,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": "https://www.tokitokievent.com/maboroshi/event?ldtag_cl=YBmlJns3RrKwh3BQNYIA5AAA_oa&lt_r=083&srclt=oa&_ly_c=6019a526-7b37-46b2-b087-7050358200e4&_ly_r=083&_ly_src=oa"
   },
   {
    "contentId": "1e589b31",
@@ -4966,7 +5093,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "8963d1e4",
@@ -4983,7 +5111,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "ca38a81c",
@@ -5000,7 +5129,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "a26f5e50",
@@ -5017,7 +5147,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "db8e448c",
@@ -5034,7 +5165,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": "https://hatenacoffee.experiful.jp/nazomenu/constellation/"
   },
   {
    "contentId": "7a1bfda7",
@@ -5051,7 +5183,8 @@
    "group": "探偵アトリエ",
    "groups": [
     "探偵アトリエ"
-   ]
+   ],
+   "official": ""
   },
   {
    "contentId": "1002a93a",
@@ -5068,7 +5201,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/crypt.html?utm_source=x&utm_medium=new&utm_campaign=261119"
   },
   {
    "contentId": "4e1d5cb5",
@@ -5085,7 +5219,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/luminous.html?utm_source=x&utm_medium=new&utm_campaign=261115"
   },
   {
    "contentId": "2edef17d",
@@ -5102,7 +5237,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/mirage.html?utm_source=x&utm_medium=new&utm_campaign=261117"
   },
   {
    "contentId": "4364648d",
@@ -5119,7 +5255,8 @@
    "group": "NANICA",
    "groups": [
     "NANICA"
-   ]
+   ],
+   "official": "https://nanica-nagoya.jp/event/mist.html?utm_source=x&utm_medium=new&utm_campaign=261113"
   },
   {
    "contentId": "fef93235",
@@ -5136,7 +5273,8 @@
    "group": "時解 eScape cafe",
    "groups": [
     "時解 eScape cafe"
-   ]
+   ],
+   "official": ""
   }
  ]
 }
