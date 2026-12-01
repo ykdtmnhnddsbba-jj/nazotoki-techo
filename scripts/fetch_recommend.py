@@ -36,6 +36,29 @@ def paged(path, params, key):
             return out
         page += 1
 
+SNS = re.compile(r"(twitter\.com|x\.com|instagram\.com|facebook\.com|youtube\.com|youtu\.be|tiktok\.com|line\.me|nazo\.site)", re.I)
+
+def link_urls(links):
+    """謎ログの links[] から URL を取り出す（文字列でも {url:...} 形式でも読む）"""
+    out = []
+    for x in links or []:
+        if isinstance(x, str):
+            u = x
+        elif isinstance(x, dict):
+            u = next((x[k] for k in ("url", "href", "link", "value", "uri") if isinstance(x.get(k), str)), "")
+        else:
+            u = ""
+        if re.match(r"https?://", u or "", re.I):
+            out.append(u.strip())
+    return out
+
+def pick_official(links):
+    """公式サイト（SNS・ESCAPE.ID 以外）を優先、なければ ESCAPE.ID のページ"""
+    us = [u for u in link_urls(links) if not SNS.search(urllib.parse.urlparse(u).netloc)]
+    off = [u for u in us if "escape.id" not in urllib.parse.urlparse(u).netloc]
+    eid = [u for u in us if "escape.id" in urllib.parse.urlparse(u).netloc]
+    return (off or eid or [""])[0]
+
 N_MONTHS = 3  # 今月・来月・再来月
 
 def month_range(today):
@@ -211,16 +234,29 @@ def main():
                 groups[it["contentId"]] = it["groups"]
     except Exception:
         pass
+    officials = {}
+    try:  # 公式サイトURLも前回の結果を使い回す（キーがあれば取得済み。空文字＝リンクなし）
+        for it in json.load(open("recommend.json", encoding="utf-8")).get("items", []):
+            if "official" in it:
+                officials[it["contentId"]] = it["official"]
+    except Exception:
+        pass
+    shown = False
     for cid in cids:
-        if cid in groups:
+        if cid in groups and cid in officials:
             continue
         c = get("/contents/" + cid, {})
         c = c.get("content", c)
         groups[cid] = [x["name"] for x in c.get("creators", [])]
+        officials[cid] = pick_official(c.get("links"))
+        if not shown and c.get("links"):
+            print("links sample:", json.dumps(c.get("links"), ensure_ascii=False)[:300])
+            shown = True
     for it in items:
         g = groups.get(it["contentId"], [])
         it["group"] = "SCRAP" if "SCRAP" in g else (g[0] if g else "")
         it["groups"] = g
+        it["official"] = officials.get(it["contentId"], "")
     # 店舗HPにしかない公演（謎ログに会場が未登録）
     add_shop_items(items, first.isoformat(), last.isoformat(), today.isoformat())
     # 手動で足す・上書きする公演（謎ログの期間が古い／載っていないもの）
