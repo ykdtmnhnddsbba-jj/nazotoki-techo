@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:12+09:00",
+ "generated_at": "2026-12-07T06:57+09:00",
  "months": [
   "2026-12",
   "2027-01",
@@ -12,24 +12,6 @@
  "source": "nazo.site+realdgame.jp",
  "items": [
   {
-   "contentId": "shop-疾風の追走からの脱出",
-   "title": "疾風の追走からの脱出",
-   "category": "hall",
-   "venue": "リアル脱出ゲーム名古屋店",
-   "pref": "愛知県",
-   "start": "2026-07-09",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": null,
-   "playable": true,
-   "url": "https://realdgame.jp/s/conan2026/",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ],
-   "shop": true
-  },
-  {
    "contentId": "bda80605",
    "title": "葵武将隊と5つの試練",
    "category": "field",
@@ -39,7 +21,7 @@
    "end": "2026-12-06",
    "permanent": false,
    "price": 700,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/bda80605",
    "group": "EFEX(エフェックス)",
    "groups": [
@@ -426,24 +408,6 @@
    "official": "https://nazoxnazo.com/event/fiesta_escape/"
   },
   {
-   "contentId": "116a3be5",
-   "title": "リトルパラレルワールド第2弾 異次元ウヲークツアー",
-   "category": "field",
-   "venue": "野外民族博物館 リトルワールド",
-   "pref": "愛知県",
-   "start": "2026-09-05",
-   "end": "2027-01-11",
-   "permanent": false,
-   "price": 1800,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/116a3be5",
-   "group": "NoEscape",
-   "groups": [
-    "NoEscape"
-   ],
-   "official": "https://noescape.co.jp/nazomemo/lp_world2/"
-  },
-  {
    "contentId": "e0bf36a9",
    "title": "謎解きゲーム ヒラメキで目的地に到着せよ!の巻",
    "category": "field",
@@ -550,6 +514,24 @@
    "official": ""
   },
   {
+   "contentId": "116a3be5",
+   "title": "リトルパラレルワールド第2弾 異次元ウヲークツアー",
+   "category": "field",
+   "venue": "野外民族博物館 リトルワールド",
+   "pref": "愛知県",
+   "start": "2026-09-05",
+   "end": "2027-01-31",
+   "permanent": false,
+   "price": 1800,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/116a3be5",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/nazomemo/lp_world2/"
+  },
+  {
    "contentId": "02c78a2c",
    "title": "魔族潜む村からの脱出",
    "category": "stadium",
@@ -595,13 +577,31 @@
    "end": "2027-01-31",
    "permanent": false,
    "price": 0,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/61e50161",
    "group": "NAZO×NAZO劇団",
    "groups": [
     "NAZO×NAZO劇団"
    ],
    "official": "https://nazoxnazo.com/event/shizuokaparco/"
+  },
+  {
+   "contentId": "bb950db9",
+   "title": "おばあちゃんが残した遺産の謎",
+   "category": "room",
+   "venue": "ジェリーの謎解きルーム",
+   "pref": "静岡県",
+   "start": "2026-12-06",
+   "end": "2027-01-31",
+   "permanent": false,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/bb950db9",
+   "group": "たぬき探偵ジェリー (維新エンターテインメント)",
+   "groups": [
+    "たぬき探偵ジェリー (維新エンターテインメント)"
+   ],
+   "official": ""
   },
   {
    "contentId": "b0f291d5",
@@ -631,7 +631,7 @@
    "end": "2027-01-31",
    "permanent": false,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/3f2b704c",
    "group": "CrazyLemon",
    "groups": [
@@ -801,6 +801,24 @@
     "SCRAP"
    ],
    "official": "https://realdgame.jp/s/fgo2026/"
+  },
+  {
+   "contentId": "cf17afad",
+   "title": "FLAG",
+   "category": "hall",
+   "venue": "TMビル(烏丸)オフィスゴコマチ 201大会議室",
+   "pref": "京都府",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/cf17afad",
+   "group": "ハードナッツ",
+   "groups": [
+    "ハードナッツ"
+   ],
+   "official": ""
   },
   {
    "contentId": "2201bb52",
@@ -4973,6 +4991,24 @@
    "official": ""
   },
   {
+   "contentId": "7d35bd04",
+   "title": "きーぼっくす",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2026-10-02",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/7d35bd04",
+   "group": "なぞねこ",
+   "groups": [
+    "なぞねこ"
+   ],
+   "official": "https://nazoneko.jp/cafemystery/"
+  },
+  {
    "contentId": "08361d00",
    "title": "からくりの罠潜む忍者屋敷からの脱出",
    "category": "room",
@@ -5196,7 +5232,7 @@
    "end": null,
    "permanent": true,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/1002a93a",
    "group": "NANICA",
    "groups": [
@@ -5214,7 +5250,7 @@
    "end": null,
    "permanent": true,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/4e1d5cb5",
    "group": "NANICA",
    "groups": [
@@ -5232,7 +5268,7 @@
    "end": null,
    "permanent": true,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/2edef17d",
    "group": "NANICA",
    "groups": [
@@ -5250,7 +5286,7 @@
    "end": null,
    "permanent": true,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/4364648d",
    "group": "NANICA",
    "groups": [
@@ -5275,6 +5311,114 @@
     "時解 eScape cafe"
    ],
    "official": ""
+  },
+  {
+   "contentId": "b2cda3d2",
+   "title": "モゾガメの上のmozo",
+   "category": "field",
+   "venue": "mozoワンダーシティ",
+   "pref": "愛知県",
+   "start": "2026-12-17",
+   "end": null,
+   "permanent": true,
+   "price": 2800,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/b2cda3d2",
+   "group": "NANICA",
+   "groups": [
+    "NANICA"
+   ],
+   "official": "https://nanica-nagoya.jp/promo/mozomozo/?utm_source=x&utm_medium=new&utm_campaign=261202"
+  },
+  {
+   "contentId": "70d279da",
+   "title": "ぼったくりな高級Barからの脱出",
+   "category": "room",
+   "venue": "NoEscape大阪店",
+   "pref": "大阪府",
+   "start": "2026-12-21",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/70d279da",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/shinjuku/sp/escape-theme/ripoff_bar/"
+  },
+  {
+   "contentId": "2ae5e08c",
+   "title": "不思議の国の女王からの脱出",
+   "category": "room",
+   "venue": "NoEscape大阪店",
+   "pref": "大阪府",
+   "start": "2026-12-21",
+   "end": null,
+   "permanent": true,
+   "price": 2800,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/2ae5e08c",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/ikebukuro/sp/escape-theme/alice/"
+  },
+  {
+   "contentId": "55283192",
+   "title": "分断された実験室からの脱出",
+   "category": "room",
+   "venue": "NoEscape大阪店",
+   "pref": "大阪府",
+   "start": "2026-12-21",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/55283192",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/shinjuku/sp/escape-theme/2lab/"
+  },
+  {
+   "contentId": "f076ccd9",
+   "title": "禁足倉庫",
+   "category": "room",
+   "venue": "NoEscape大阪店",
+   "pref": "大阪府",
+   "start": "2026-12-21",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/f076ccd9",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/ikebukuro/sp/escape-theme/anomaly201/"
+  },
+  {
+   "contentId": "00d8fbfd",
+   "title": "謎の研究施設からの脱出",
+   "category": "room",
+   "venue": "NoEscape大阪店",
+   "pref": "大阪府",
+   "start": "2026-12-21",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/00d8fbfd",
+   "group": "NoEscape",
+   "groups": [
+    "NoEscape"
+   ],
+   "official": "https://noescape.co.jp/ikebukuro/sp/escape-theme/mini2/"
   }
  ]
 }
