@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:57+09:00",
+ "generated_at": "2026-12-14T07:21+09:00",
  "months": [
   "2026-12",
   "2027-01",
@@ -12,96 +12,6 @@
  "source": "nazo.site+realdgame.jp",
  "items": [
   {
-   "contentId": "bda80605",
-   "title": "葵武将隊と5つの試練",
-   "category": "field",
-   "venue": "岡崎城公園",
-   "pref": "愛知県",
-   "start": "2026-08-07",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": 700,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/bda80605",
-   "group": "EFEX(エフェックス)",
-   "groups": [
-    "EFEX(エフェックス)"
-   ],
-   "official": "https://efex.co.jp/okazakijou-nazo2026/"
-  },
-  {
-   "contentId": "5837478a",
-   "title": "神の積み木は脆すぎる",
-   "category": "hall",
-   "venue": "大阪市立中央会館",
-   "pref": "大阪府",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/5837478a",
-   "group": "EscaPLUGGED",
-   "groups": [
-    "EscaPLUGGED"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "6bc150a3",
-   "title": "Cobalt Blue Case File. (コバルトブルーケースファイル)",
-   "category": "hall",
-   "venue": "大阪市立中央会館",
-   "pref": "大阪府",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/6bc150a3",
-   "group": "EscaPLUGGED",
-   "groups": [
-    "EscaPLUGGED"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "af78e994",
-   "title": "物語の幸せな終わらせ方",
-   "category": "hall",
-   "venue": "大阪市立中央会館",
-   "pref": "大阪府",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/af78e994",
-   "group": "EscaPLUGGED",
-   "groups": [
-    "EscaPLUGGED"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "0efa6e64",
-   "title": "疾風の追走(ハイウェイ)からの脱出",
-   "category": "hall",
-   "venue": "京都烏丸コンベンションホール",
-   "pref": "京都府",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "permanent": false,
-   "price": null,
-   "playable": true,
-   "url": "https://www.nazo.site/content/contents/0efa6e64",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ],
-   "official": "https://realdgame.jp/s/conan2026/?utm_source=X&utm_medium=social&utm_campaign=reald_conan2026"
-  },
-  {
    "contentId": "3d5c28bb",
    "title": "緋色の捜査網からの脱出",
    "category": "hall",
@@ -111,7 +21,7 @@
    "end": "2026-12-13",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/3d5c28bb",
    "group": "SCRAP",
    "groups": [
@@ -129,7 +39,7 @@
    "end": "2026-12-13",
    "permanent": false,
    "price": null,
-   "playable": true,
+   "playable": false,
    "url": "https://www.nazo.site/content/contents/0efa6e64",
    "group": "SCRAP",
    "groups": [
@@ -487,7 +397,7 @@
    "end": "2027-01-24",
    "permanent": false,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/d0b376ba",
    "group": "SCRAP",
    "groups": [
@@ -496,22 +406,22 @@
    "official": ""
   },
   {
-   "contentId": "0b995a09",
-   "title": "この水族館、なんか変。",
-   "category": "hall",
-   "venue": "竹島水族館",
+   "contentId": "e3eb2fb7",
+   "title": "ジャックされた映画祭",
+   "category": "stadium",
+   "venue": "ミッドランドスクエア シネマ2",
    "pref": "愛知県",
-   "start": "2027-01-23",
-   "end": "2027-01-30",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
    "permanent": false,
-   "price": null,
+   "price": 3200,
    "playable": false,
-   "url": "https://www.nazo.site/content/contents/0b995a09",
-   "group": "ウィーケン!",
+   "url": "https://www.nazo.site/content/contents/e3eb2fb7",
+   "group": "アットビ",
    "groups": [
-    "ウィーケン!"
+    "アットビ"
    ],
-   "official": ""
+   "official": "https://www.midland-sq-cinema.jp/topics_detail/5248"
   },
   {
    "contentId": "116a3be5",
@@ -639,6 +549,24 @@
     "NoA"
    ],
    "official": "https://escape.id/crazylemon-org/e-only-one/"
+  },
+  {
+   "contentId": "0b995a09",
+   "title": "この水族館、なんか変。",
+   "category": "hall",
+   "venue": "竹島水族館",
+   "pref": "愛知県",
+   "start": "2027-01-23",
+   "end": "2027-02-06",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/0b995a09",
+   "group": "ウィーケン!",
+   "groups": [
+    "ウィーケン!"
+   ],
+   "official": ""
   },
   {
    "contentId": "a52767ea",
@@ -794,7 +722,7 @@
    "end": "2027-02-28",
    "permanent": false,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/89ae24a4",
    "group": "SCRAP",
    "groups": [
@@ -2653,6 +2581,24 @@
    "official": ""
   },
   {
+   "contentId": "7d201f30",
+   "title": "封剣箱",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2022-11-01",
+   "end": null,
+   "permanent": true,
+   "price": 1500,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/7d201f30",
+   "group": "hazの箱なぞ",
+   "groups": [
+    "hazの箱なぞ"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "a9dd5f99",
    "title": "マダム・ルクレールの交霊会",
    "category": "room",
@@ -3013,6 +2959,42 @@
    "official": ""
   },
   {
+   "contentId": "372997a7",
+   "title": "チョコレート工場からの脱出",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2023-09-22",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/372997a7",
+   "group": "時解 eScape cafe",
+   "groups": [
+    "時解 eScape cafe"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "fcf5cb59",
+   "title": "ファンキーポップ人狼ゲーム",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2023-09-22",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/fcf5cb59",
+   "group": "時解 eScape cafe",
+   "groups": [
+    "時解 eScape cafe"
+   ],
+   "official": "http://www.tokitokiescape.com/sp/riddle.html"
+  },
+  {
    "contentId": "c38c437f",
    "title": "惑枠",
    "category": "cafe",
@@ -3104,6 +3086,24 @@
    "official": "https://nazoad.com/event/genius_cafe/"
   },
   {
+   "contentId": "3fedf075",
+   "title": "LAST TREASURE 或る富豪の宝石箱",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-03-01",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/3fedf075",
+   "group": "ナゾのみかん箱",
+   "groups": [
+    "ナゾのみかん箱"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "dd9d2c8e",
    "title": "4つのキューブとまわる床",
    "category": "cafe",
@@ -3178,6 +3178,24 @@
    "official": "https://realdgame.jp/s/tensura/"
   },
   {
+   "contentId": "2f596989",
+   "title": "さいころぼっくす",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-04-28",
+   "end": null,
+   "permanent": true,
+   "price": 1320,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/2f596989",
+   "group": "なぞねこ",
+   "groups": [
+    "なぞねこ"
+   ],
+   "official": "https://nazoneko.jp/boadgame/"
+  },
+  {
    "contentId": "da35a8a7",
    "title": "非公認グランフロント大阪周遊",
    "category": "field",
@@ -3228,6 +3246,24 @@
     "いっぺい"
    ],
    "official": ""
+  },
+  {
+   "contentId": "b23ab237",
+   "title": "タイムカプセル",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-07-03",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/b23ab237",
+   "group": "なぞねこ",
+   "groups": [
+    "なぞねこ"
+   ],
+   "official": "https://nazoneko.jp/cafemystery/"
   },
   {
    "contentId": "ce9effcd",
@@ -3374,6 +3410,24 @@
    "official": "https://realdgame.jp/s/beat_tower/"
   },
   {
+   "contentId": "76a8dc3c",
+   "title": "愛である",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-10-03",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/76a8dc3c",
+   "group": "繭玉工房",
+   "groups": [
+    "繭玉工房"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "8c75b130",
    "title": "謎の部屋からの脱出",
    "category": "room",
@@ -3426,6 +3480,42 @@
     "時解 eScape cafe"
    ],
    "official": "https://www.tokitokievent.com/prison"
+  },
+  {
+   "contentId": "6f38b152",
+   "title": "幻のキノコ",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-11-07",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/6f38b152",
+   "group": "ラジエル -Rasiel Library-",
+   "groups": [
+    "ラジエル -Rasiel Library-"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "172b2248",
+   "title": "本の中の小さな宇宙",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2024-11-07",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/172b2248",
+   "group": "ラジエル -Rasiel Library-",
+   "groups": [
+    "ラジエル -Rasiel Library-"
+   ],
+   "official": ""
   },
   {
    "contentId": "f56b2ec0",
@@ -3498,6 +3588,24 @@
     "タカラッシュ"
    ],
    "official": "https://huntersvillage.jp/quest/scmaglev2024"
+  },
+  {
+   "contentId": "d265be39",
+   "title": "初代魔王の箱と最高の魔術解除士",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2025-02-16",
+   "end": null,
+   "permanent": true,
+   "price": 2000,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/d265be39",
+   "group": "かえりみち工房",
+   "groups": [
+    "かえりみち工房"
+   ],
+   "official": ""
   },
   {
    "contentId": "08be862d",
@@ -3716,6 +3824,42 @@
    "official": "https://mysterycircus.jp/events/304"
   },
   {
+   "contentId": "bed5de08",
+   "title": "変換字",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2025-06-04",
+   "end": null,
+   "permanent": true,
+   "price": 1000,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/bed5de08",
+   "group": "NazoGram",
+   "groups": [
+    "NazoGram"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "f0f93d38",
+   "title": "配置〜ズ",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2025-06-04",
+   "end": null,
+   "permanent": true,
+   "price": 1200,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/f0f93d38",
+   "group": "NazoGram",
+   "groups": [
+    "NazoGram"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "18c60da2",
    "title": "MYSTERY MAIL BOX 〜Mystery Manからの招待状〜 繋がりし紺碧",
    "category": "field",
@@ -3818,6 +3962,42 @@
     "SCRAP"
    ],
    "official": "https://realdgame.jp/s/item/"
+  },
+  {
+   "contentId": "a84e0ecd",
+   "title": "解読戦士リドル☆スター",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2025-08-02",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/a84e0ecd",
+   "group": "Primalade(プライマレード)",
+   "groups": [
+    "Primalade(プライマレード)"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "988c61ba",
+   "title": "スキマでダンジョン",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2025-08-06",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/988c61ba",
+   "group": "ミステリージャック",
+   "groups": [
+    "ミステリージャック"
+   ],
+   "official": "https://www.mystery-jack.com/nazotoki-summit-4/%E3%82%B9%E3%82%AD%E3%83%9E%E3%81%A7%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3"
   },
   {
    "contentId": "85b841a8",
@@ -4991,6 +5171,42 @@
    "official": ""
   },
   {
+   "contentId": "9352f183",
+   "title": "くろいボトルなぞ",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2026-09-15",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/9352f183",
+   "group": "pinto Lab",
+   "groups": [
+    "pinto Lab"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "69e1eb25",
+   "title": "ピンクのボトルなぞ",
+   "category": "cafe",
+   "venue": "謎解きカフェ&ボードゲーム なぞねこ",
+   "pref": "愛知県",
+   "start": "2026-09-15",
+   "end": null,
+   "permanent": true,
+   "price": null,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/69e1eb25",
+   "group": "pinto Lab",
+   "groups": [
+    "pinto Lab"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "7d35bd04",
    "title": "きーぼっくす",
    "category": "cafe",
@@ -5304,7 +5520,7 @@
    "end": null,
    "permanent": true,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/fef93235",
    "group": "時解 eScape cafe",
    "groups": [
@@ -5419,6 +5635,24 @@
     "NoEscape"
    ],
    "official": "https://noescape.co.jp/ikebukuro/sp/escape-theme/mini2/"
+  },
+  {
+   "contentId": "04aa4348",
+   "title": "いつもの猫の、かくれんぼ",
+   "category": "cafe",
+   "venue": "今日も今日とてフォカッチャ",
+   "pref": "大阪府",
+   "start": "2027-01-08",
+   "end": null,
+   "permanent": true,
+   "price": 1200,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/04aa4348",
+   "group": "AporiQ",
+   "groups": [
+    "AporiQ"
+   ],
+   "official": "https://itsumono-neko-kakurenbo.pages.dev/shop"
   }
  ]
 }
