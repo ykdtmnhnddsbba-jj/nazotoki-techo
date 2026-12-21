@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:21+09:00",
+ "generated_at": "2026-12-21T09:24+09:00",
  "months": [
   "2026-12",
   "2027-01",
@@ -11,150 +11,6 @@
  ],
  "source": "nazo.site+realdgame.jp",
  "items": [
-  {
-   "contentId": "3d5c28bb",
-   "title": "緋色の捜査網からの脱出",
-   "category": "hall",
-   "venue": "リアル脱出ゲーム京都店",
-   "pref": "京都府",
-   "start": "2026-10-09",
-   "end": "2026-12-13",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/3d5c28bb",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ],
-   "official": "https://realdgame.jp/conan2020/"
-  },
-  {
-   "contentId": "0efa6e64",
-   "title": "疾風の追走(ハイウェイ)からの脱出",
-   "category": "hall",
-   "venue": "読売テレビ 新社屋 10hall",
-   "pref": "大阪府",
-   "start": "2026-10-24",
-   "end": "2026-12-13",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/0efa6e64",
-   "group": "SCRAP",
-   "groups": [
-    "SCRAP"
-   ],
-   "official": "https://realdgame.jp/s/conan2026/?utm_source=X&utm_medium=social&utm_campaign=reald_conan2026"
-  },
-  {
-   "contentId": "d8e6d65d",
-   "title": "ラスフェルの塔",
-   "category": "hall",
-   "venue": "マルコノスタルジ",
-   "pref": "大阪府",
-   "start": "2026-12-04",
-   "end": "2026-12-13",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/d8e6d65d",
-   "group": "空空-karakara-",
-   "groups": [
-    "空空-karakara-"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "8cae6665",
-   "title": "抜け穴ひそむ ミラクルスタジアム",
-   "category": "stadium",
-   "venue": "ふれあい会議室 名古屋 No.143",
-   "pref": "愛知県",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "permanent": false,
-   "price": 3000,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/8cae6665",
-   "group": "アットビ",
-   "groups": [
-    "アットビ"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "bc785aa5",
-   "title": "SCRAP",
-   "category": "hall",
-   "venue": "江南市地域交流センター",
-   "pref": "愛知県",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/bc785aa5",
-   "group": "pinto Lab",
-   "groups": [
-    "pinto Lab"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "73c502ae",
-   "title": "オオカミと飲もう!乾杯ワイワイ忘年会",
-   "category": "room",
-   "venue": "江南市地域交流センター",
-   "pref": "愛知県",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/73c502ae",
-   "group": "リドレイク",
-   "groups": [
-    "リドレイク"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "1c31be9c",
-   "title": "魔王様、引っ越し中に申し訳ありません!勇者がすぐそこに現れました!",
-   "category": "hall",
-   "venue": "江南市地域交流センター",
-   "pref": "愛知県",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/1c31be9c",
-   "group": "なぞねこ",
-   "groups": [
-    "なぞねこ"
-   ],
-   "official": ""
-  },
-  {
-   "contentId": "2bd6e752",
-   "title": "人類置換プログラム",
-   "category": "room",
-   "venue": "ふれあい貸し会議室 栄No142",
-   "pref": "愛知県",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "permanent": false,
-   "price": null,
-   "playable": false,
-   "url": "https://www.nazo.site/content/contents/2bd6e752",
-   "group": "Primalade(プライマレード)",
-   "groups": [
-    "Primalade(プライマレード)"
-   ],
-   "official": ""
-  },
   {
    "contentId": "01ef8331",
    "title": "クローバーの国とトランプの魔法",
@@ -388,6 +244,60 @@
    "official": "https://realdgame.jp/s/star-detective-precure/?utm_source=X&utm_medium=social&utm_campaign=reald_star-detective-precure"
   },
   {
+   "contentId": "bd3f75c1",
+   "title": "ナゾトキBINGO(岡山謎解き同好会)",
+   "category": "hall",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/bd3f75c1",
+   "group": "岡山謎解き同好会",
+   "groups": [
+    "岡山謎解き同好会"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "8227feb6",
+   "title": "ワカラズヤ",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/8227feb6",
+   "group": "ShareKOBE",
+   "groups": [
+    "ShareKOBE"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "4c61a08d",
+   "title": "果てなき祈りを刻む遺跡で",
+   "category": "hall",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/4c61a08d",
+   "group": "スパイシードロップス",
+   "groups": [
+    "スパイシードロップス"
+   ],
+   "official": ""
+  },
+  {
    "contentId": "d0b376ba",
    "title": "マッド博士の異常な遺言状",
    "category": "hall",
@@ -406,6 +316,24 @@
    "official": ""
   },
   {
+   "contentId": "3387beab",
+   "title": "惑星オリオンからの脱出",
+   "category": "hall",
+   "venue": "リアル脱出ゲーム大阪心斎橋店",
+   "pref": "大阪府",
+   "start": "2027-01-15",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/3387beab",
+   "group": "SCRAP",
+   "groups": [
+    "SCRAP"
+   ],
+   "official": "http://realdgame.jp/ajito/osaka/2015/03/orion-Planet.html"
+  },
+  {
    "contentId": "e3eb2fb7",
    "title": "ジャックされた映画祭",
    "category": "stadium",
@@ -422,6 +350,204 @@
     "アットビ"
    ],
    "official": "https://www.midland-sq-cinema.jp/topics_detail/5248"
+  },
+  {
+   "contentId": "164486b9",
+   "title": "たぶんなに?",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/164486b9",
+   "group": "NAZONE",
+   "groups": [
+    "NAZONE"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "a66ddd06",
+   "title": "アンサーチ",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/a66ddd06",
+   "group": "ナゾトミライ",
+   "groups": [
+    "ナゾトミライ"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "226e6c61",
+   "title": "エスケープフロムレンタルスペース",
+   "category": "room",
+   "venue": "アメニティ北堀江 302",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": 2000,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/226e6c61",
+   "group": "CrossXOne",
+   "groups": [
+    "CrossXOne"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "aec2851d",
+   "title": "ナゾチェンジ!",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": 2000,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/aec2851d",
+   "group": "ミステリージャック",
+   "groups": [
+    "ミステリージャック"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "7bd4e19d",
+   "title": "三十三問堂",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/7bd4e19d",
+   "group": "はんなりどる",
+   "groups": [
+    "はんなりどる"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "1f225a18",
+   "title": "怒れる神々の島からの生還",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": 2500,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/1f225a18",
+   "group": "ナゾトキ番長",
+   "groups": [
+    "ナゾトキ番長"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "b5c2af5b",
+   "title": "百均謎",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": 2500,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/b5c2af5b",
+   "group": "リドレイク",
+   "groups": [
+    "リドレイク"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "06ee5bab",
+   "title": "限界ギルドの新人研修?",
+   "category": "hall",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/06ee5bab",
+   "group": "X LixiT",
+   "groups": [
+    "X LixiT"
+   ],
+   "official": "https://xlixit.official.jp/contents/guild_training"
+  },
+  {
+   "contentId": "56418384",
+   "title": "なぞほぐし",
+   "category": "room",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/56418384",
+   "group": "ロボバコ(いっぺぃ)",
+   "groups": [
+    "ロボバコ(いっぺぃ)"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "96697e6b",
+   "title": "カケコメ英断スグトキリドル",
+   "category": "room",
+   "venue": "miel北堀江",
+   "pref": "大阪府",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": 1800,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/96697e6b",
+   "group": "teaparty",
+   "groups": [
+    "teaparty"
+   ],
+   "official": ""
+  },
+  {
+   "contentId": "7ba58569",
+   "title": "闇の魔法使い潜む古城からの脱出",
+   "category": "hall",
+   "venue": "大阪祭典なにわ区民ホール(旧 浪速区民センター)",
+   "pref": "大阪府",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "permanent": false,
+   "price": null,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/7ba58569",
+   "group": "岡山謎解き同好会",
+   "groups": [
+    "岡山謎解き同好会"
+   ],
+   "official": ""
   },
   {
    "contentId": "116a3be5",
@@ -514,6 +640,24 @@
    "official": ""
   },
   {
+   "contentId": "2f2a9393",
+   "title": "未来からの緊急通信",
+   "category": "field",
+   "venue": "ガスエネルギー館",
+   "pref": "愛知県",
+   "start": "2026-12-20",
+   "end": "2027-01-31",
+   "permanent": false,
+   "price": 0,
+   "playable": true,
+   "url": "https://www.nazo.site/content/contents/2f2a9393",
+   "group": "アットビ",
+   "groups": [
+    "アットビ"
+   ],
+   "official": "https://enekan.tohogas.co.jp/news/2026/12/post-29.html"
+  },
+  {
    "contentId": "b0f291d5",
    "title": "WORDEAL",
    "category": "hall",
@@ -551,6 +695,22 @@
    "official": "https://escape.id/crazylemon-org/e-only-one/"
   },
   {
+   "contentId": "3e6c53a4",
+   "title": "とある街コンからの脱出",
+   "category": "hall",
+   "venue": "肥後橋遊結スペース",
+   "pref": "大阪府",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "permanent": false,
+   "price": 2500,
+   "playable": false,
+   "url": "https://www.nazo.site/content/contents/3e6c53a4",
+   "group": "",
+   "groups": [],
+   "official": ""
+  },
+  {
    "contentId": "0b995a09",
    "title": "この水族館、なんか変。",
    "category": "hall",
@@ -578,7 +738,7 @@
    "end": "2027-02-14",
    "permanent": false,
    "price": null,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/a52767ea",
    "group": "SCRAP",
    "groups": [
@@ -5538,7 +5698,7 @@
    "end": null,
    "permanent": true,
    "price": 2800,
-   "playable": false,
+   "playable": true,
    "url": "https://www.nazo.site/content/contents/b2cda3d2",
    "group": "NANICA",
    "groups": [
