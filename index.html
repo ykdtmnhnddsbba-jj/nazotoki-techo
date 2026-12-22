@@ -220,7 +220,7 @@ nav button small.wn{background:#3b1c1c;color:#ff9a9a}
 <footer>感想・成績はこのブラウザと（連携すれば）あなたのGoogle Driveにだけ保存されます。このサイト自体にはデータは含まれていません。</footer>
 <div id="modalRoot"></div>
 
-<script src="../portal/lib/techo-google.js"></script>
+<script src="../portal/lib/techo-google.js?v=2"></script>
 <script>
 'use strict';
 /* =============== utils =============== */
@@ -407,26 +407,24 @@ function gLoad(scope){const t=GA&&GA.token(scope);gToken=t?t.t:null;gExp=t?t.e:0
 gLoad();
 function gRedirect(prompt,scope){if(!GA)throw new Error(gAuthMsg||'共通ファイルを読み込めませんでした');return GA.redirect(prompt,scope||G_SCOPE)}
 async function driveAuth(interactive){
-  if(gLoad())return;                                   // ほかの手帖でログイン済みなら、そのトークンを使う
+  if(GA&&await GA.ensure(interactive)){gLoad();return}  // 切れていれば画面を動かさずに取り直す。ほかの手帖でログイン済みなら、そのトークンを使う
   if(!String(settings.google_client_id||'').trim())throw new Error('Google クライアントIDが未設定です（設定タブ）');
+  if(interactive&&navigator.onLine===false)throw new Error('いまは通信できません。変更はこの端末に残り、つながったら自動で同期します');
   if(interactive)return gRedirect('');
   throw new Error('再接続が必要です');
 }
-/* 起動時：トークンがあれば同期、無ければ1回だけ無言で再認証を試す（ループ防止つき） */
+/* 起動時：つないであれば同期する。トークンの取り直しと、開いている間の見回りは共通ファイルがする */
 function gStartup(){
   if(gAuthMsg){const m=gAuthMsg;gAuthMsg='';setTimeout(()=>toast(m,6000),400)}
   if(!settings.google_client_id||!GA)return;
-  if(gToken){driveSync(false);return}
-  if(!settings.drive_linked)return;
-  if(!GA.silentOk()){setSync('need');return}
-  gRedirect('none');
+  GA.boot(()=>settings.drive_linked,()=>driveSync(false));
 }
-window.addEventListener('pageshow',e=>{if(e.persisted){syncing=false;setSync('need')}});
+window.addEventListener('pageshow',e=>{if(e.persisted){syncing=false;if(settings.drive_linked)driveSync(false)}});
 const gFetch=(url,opt={})=>GA.fetch(url,opt);
 async function driveSync(interactive){
   if(syncing)return;syncing=true;setSync('busy');let changed=false;
   try{
-    if(!gToken||Date.now()>gExp-60000)await driveAuth(interactive);
+    await driveAuth(interactive);
     const id=await GA.syncFile(DRIVE_FILE,driveFileId,async remote=>{
       const sig0=JSON.stringify([db.records,db.notes]);
       db=mergeDb(db,{records:(remote&&remote.records)||{},notes:(remote&&remote.notes)||{}});saveLocal();
@@ -435,15 +433,17 @@ async function driveSync(interactive){
     driveFileId=id;settings.drive_linked=true;saveSettings();setSync('ok');
     if(changed)render();
     return true;
-  }catch(e){if(e&&e.forget)driveFileId=null;setSync(interactive?'bad':'need');if(interactive)toast(e.message,5000);console.warn(e);return false}
+  }catch(e){if(e&&e.forget)driveFileId=null;setSync(interactive?'bad':GA?GA.failState(e):'need');if(interactive)toast(e.message,5000);console.warn(e);return false}
   finally{syncing=false}
 }
 function scheduleSync(){
   if(!settings.drive_linked)return;
   setSync('dirty');clearTimeout(syncTimer);
-  syncTimer=setTimeout(()=>{if(gLoad()&&Date.now()<gExp-60000)driveSync(false);else setSync('need')},2500);
+  const go=()=>{if(syncing){syncTimer=setTimeout(go,1000);return}driveSync(false)};   // 送っている間の変更は、終わってから送る
+  syncTimer=setTimeout(go,2500);
 }
 function setSync(s){
+  if(GA)GA.note(s);
   syncState=s;const c=$('#syncChip');if(!c)return;
   const map={off:['☁ Drive未連携',''],need:['☁ 要再接続（クリック）','bad'],ok:['☁ 同期済み','ok'],dirty:['☁ 未同期…','bad'],busy:['☁ 同期中…',''],bad:['☁ 同期エラー（クリック）','bad']};
   const [t,cls]=map[s]||map.off;c.textContent=t;c.className='chip '+cls;
@@ -1117,7 +1117,7 @@ function renderSettings(m){
     <p class="hint">評価を保存するたびに、あなたのDriveの <b>${DRIVE_FILE}</b> へ自動保存します（このアプリが作ったファイルだけを扱う権限）。初回だけDriveのトップにファイルができるので、お好みのフォルダへ移動してください（以後も名前で見つかります）。</p>
     <div class="field"><label>Google OAuth クライアントID（アニメ手帖と共通）</label><input type="text" id="cid" value="${esc(settings.google_client_id)}"></div>
     <div class="row"><button class="btn pri" id="syncNow">連携 / 今すぐ同期</button><span class="hint">状態: <span id="syncTxt"></span></span></div>
-    <p class="hint">テストモードのため、ときどき画面右上の「☁ 要再接続」から再接続が必要です。</p>
+    <p class="hint">ログインは自動で更新します。右上に「☁ 要再接続」と出たときだけ、押してつなぎ直してください。</p>
   </div>
   <div class="panel"><h2>データ（現在 ${n}件）</h2>
     <div class="row">
