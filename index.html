@@ -630,7 +630,7 @@ ui.reco={m:0,kind:'show',cat:[],perm:false,hideDone:false,cols:rcCols,region:'�
 let recoData=null,recoErr='',recoBusy=false;
 function loadReco(){
   if(recoBusy)return;recoBusy=true;
-  const rr=()=>{recoBusy=false;if(ui.tab==='reco'||ui.tab==='plan')render()};
+  const rr=()=>{recoBusy=false;if(ui.tab==='reco'||ui.tab==='plan'||ui.tab==='buy')render()};
   fetch('recommend.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
     .then(j=>{recoData=j;rr()}).catch(e=>{recoErr=String(e.message||e);rr()});
 }
@@ -800,6 +800,7 @@ const yen=n=>'¥'+Number(n||0).toLocaleString();
 /* メルカリで安い順に探すリンク（タイトルの記号を外して団体名を足す） */
 const mercariUrl=r=>'https://jp.mercari.com/search?status=on_sale&sort=price&order=asc&keyword='+encodeURIComponent([String(r.title||'').replace(/[『』「」（）()【】]/g,' '),r.group||''].join(' ').replace(/\s+/g,' ').trim());
 function renderBuy(m){
+  if(!recoData&&!recoErr)loadReco();  /* 公式サイトのリンクは recommend.json からも引く */
   const wish=buyItems('wish'),own=buyItems('owned'),v=ui.buyView==='owned'?'owned':'wish';
   const sum=a=>a.reduce((t,r)=>t+(+r.price||0),0);
   const sort=a=>a.sort((x,y)=>(x.date||'9999').localeCompare(y.date||'9999')||x.title.localeCompare(y.title));
@@ -808,10 +809,11 @@ function renderBuy(m){
   const card=r=>{
     const tu=/^https?:\/\//i.test(r.ticket_url||'')?r.ticket_url:'';
     const nz=r.nazolog_content_id?`<a class="btn" href="https://www.nazo.site/content/contents/${esc(r.nazolog_content_id)}" target="_blank" rel="noopener">謎ログ ↗</a>`:'';
+    const ou=officialOf(r),of=ou&&ou!==tu?offLink(ou,'btn'):'';
     const act=v==='wish'?`<button type="button" class="btn pri byGot" data-id="${esc(r.id)}">✔ 買った</button>`:`<button type="button" class="btn pri byDone" data-id="${esc(r.id)}">✔ 遊んだ（実績へ）</button>`;
     return`<div class="bycard"><div class="pr">${+r.price?yen(r.price):'<span class="hint">価格未登録</span>'}<small>${r.date?esc(fmtDate(r.date)):'日付なし'}</small></div><div><div class="ttl">${esc(r.title)}${nzPending(r)?' <span class="un" title="謎ログに未反映">未反映</span>':''}</div>
       <div class="meta">${esc([r.group,r.format].filter(Boolean).join(' ／ '))}</div>${r.buy_note?`<div class="meta">💡 ${esc(r.buy_note)}</div>`:''}
-      <div class="row" style="margin-top:8px">${act}${tu?`<a class="btn" href="${esc(tu)}" target="_blank" rel="noopener">🛒 購入ページ</a>`:''}${v==='wish'?`<a class="btn" href="${esc(mercariUrl(r))}" target="_blank" rel="noopener">メルカリ ↗</a>`:''}${nz}${gcEligible(r)?gcBtn(r,'btn'):''}<button type="button" class="btn byEdit" data-id="${esc(r.id)}">編集</button></div></div></div>`;
+      <div class="row" style="margin-top:8px">${act}${tu?`<a class="btn" href="${esc(tu)}" target="_blank" rel="noopener">🛒 購入ページ</a>`:''}${v==='wish'?`<a class="btn" href="${esc(mercariUrl(r))}" target="_blank" rel="noopener">メルカリ ↗</a>`:''}${of}${nz}${gcEligible(r)?gcBtn(r,'btn'):''}<button type="button" class="btn byEdit" data-id="${esc(r.id)}">編集</button></div></div></div>`;
   };
   let h=`<div class="totbar"><span>${v==='wish'?'買う予定':'手元にある'}<b>${rs.length}</b>件</span><span>合計<b>${yen(tot)}</b>${noPr?`（価格未登録 ${noPr}件）`:''}</span></div>`;
   h+=rs.length?rs.map(card).join(''):`<div class="empty">${v==='wish'?'買う予定のものはありません。<br>「オススメ」の購入系から「予定に入れる」か、＋追加で入れられます。':'手元にある未プレイのものはありません。'}</div>`;
