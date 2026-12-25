@@ -479,9 +479,9 @@ let gcToken=null,gcExp=0,gcBusy=false;
     if(t&&t.e>Date.now()){gcToken=t.t;gcExp=t.e}
   }catch(e){}
 })();
-/* カレンダーに入れられる予定：日付つきの予定。購入系（持ち帰り・Web謎・その他）は「購入予定」（未購入）のものだけ */
-const gcEligible=r=>!!r&&!r.deleted&&isPlan(r)&&(kindOf(r)!=='buy'||buyStage(r)==='wish')&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||'');
-const gcSig=r=>[r.title,r.date,r.time||'',r.gcal_min||GC_MIN,r.venue||'',r.ticket_url||'',r.group||''].join('|');
+/* カレンダーに入れられる予定：日付つきの予定すべて（購入済みの持ち帰り・Web謎は「遊ぶ日」として入る） */
+const gcEligible=r=>!!r&&!r.deleted&&isPlan(r)&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||'');
+const gcSig=r=>[r.title,r.date,r.time||'',r.gcal_min||GC_MIN,r.venue||'',r.ticket_url||'',r.group||'',...(buyStage(r)==='owned'&&isBuy(r)?['owned']:[])].join('|');
 const gcDone=r=>r.gcal_sig===gcSig(r);
 const gcEventId=id=>'techo'+Array.from(new TextEncoder().encode(String(id))).map(b=>b.toString(16).padStart(2,'0')).join('');
 function gcBtn(r,cls){
@@ -490,7 +490,7 @@ function gcBtn(r,cls){
 }
 function gcBody(r){
   const desc=[r.group&&'団体: '+r.group,r.format&&'形式: '+r.format,r.price&&'価格: ¥'+Number(r.price).toLocaleString(),/^https?:\/\//i.test(r.ticket_url||'')&&'チケット: '+r.ticket_url,'謎解き手帖: '+location.origin+location.pathname].filter(Boolean).join('\n');
-  const b={summary:(isBuy(r)?'【購入】':'')+r.title,status:'confirmed',description:desc,location:r.venue||''};
+  const b={summary:(isBuy(r)&&buyStage(r)==='wish'?'【購入】':'')+r.title,status:'confirmed',description:desc,location:r.venue||''};
   if(/^\d{2}:\d{2}$/.test(r.time||'')){
     const[y,mo,d]=r.date.split('-').map(Number),[h,mi]=r.time.split(':').map(Number);
     b.start={dateTime:r.date+'T'+r.time+':00',timeZone:'Asia/Tokyo'};
@@ -501,13 +501,46 @@ function gcBody(r){
   }
   return b;
 }
-async function gcPut(r){
-  const base='https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(settings.gcal_id||GC_DEFAULT_ID)+'/events',id=gcEventId(r.id),body=gcBody(r);
-  const H={'Content-Type':'application/json',Authorization:'Bearer '+gcToken};
-  let res=await fetch(base,{method:'POST',headers:H,body:JSON.stringify({...body,id})});
-  if(res.status===409)res=await fetch(base+'/'+id,{method:'PATCH',headers:H,body:JSON.stringify(body)});
+const gcBase=()=>'https://www.googleapis.com/calendar/v3/calendars/'+encodeURIComponent(settings.gcal_id||GC_DEFAULT_ID)+'/events';
+async function gcReq(url,method,body){
+  const res=await fetch(url,{method:method||'GET',headers:{'Content-Type':'application/json',Authorization:'Bearer '+gcToken},body:body&&JSON.stringify(body)});
   if(res.status===401){gcToken=null;throw new Error('auth')}
-  if(!res.ok){let m='';try{m=(await res.json()).error.message}catch(e){}throw new Error(res.status+' '+m)}
+  if(!res.ok&&res.status!==404&&res.status!==409){let m='';try{m=(await res.json()).error.message}catch(e){}throw new Error(res.status+' '+m)}
+  return res;
+}
+/* この手帖が作った予定がカレンダーに残っているか（消された予定は cancelled で返る） */
+async function gcExists(r){const res=await gcReq(gcBase()+'/'+gcEventId(r.id));return res.ok&&(await res.json()).status!=='cancelled'}
+async function gcPut(r){
+  const id=gcEventId(r.id),body=gcBody(r);
+  let res=await gcReq(gcBase(),'POST',{...body,id});
+  if(res.status===409)res=await gcReq(gcBase()+'/'+id,'PATCH',body);
+  if(!res.ok)throw new Error(String(res.status));
+}
+/* 手で作った予定との二重登録を防ぐ：同じ日の予定の題名・説明に、公演名と同じ言葉が続けて入っていれば「同じ予定かも」とみなす */
+const gcNorm=t=>String(t||'').normalize('NFKC').toLowerCase().replace(/<[^>]*>/g,'').replace(/リアル脱出ゲーム|からの脱出|キット版/g,'').replace(/[^\p{L}\p{N}]/gu,'');
+function gcLooksSame(title,ev){
+  const a=gcNorm(title),b=gcNorm((ev.summary||'')+' '+(ev.description||'')),n=Math.min(6,a.length);
+  if(n<2)return false;
+  for(let i=0;i+n<=a.length;i++)if(b.includes(a.slice(i,i+n)))return true;
+  return false;
+}
+async function gcSimilar(r){
+  const q=new URLSearchParams({timeMin:r.date+'T00:00:00+09:00',timeMax:r.date+'T23:59:59+09:00',singleEvents:'true',maxResults:'100',timeZone:'Asia/Tokyo'});
+  const res=await gcReq(gcBase()+'?'+q);
+  if(!res.ok)throw new Error(String(res.status));
+  return((await res.json()).items||[]).filter(e=>e.status!=='cancelled'&&!/^techo[0-9a-f]+$/.test(e.id)&&gcLooksSame(r.title,e));
+}
+/* 似た予定が見つかったときの確認。'link'＝新しく作らず登録済みにする／'add'＝別に登録／''＝やめる */
+function gcAskSame(r,evs){
+  return new Promise(done=>{
+    const when=e=>e.start&&e.start.dateTime?e.start.dateTime.slice(11,16)+'〜':'終日';
+    $('#modalRoot').innerHTML=`<div class="ov"><div class="modal" style="max-width:520px"><h2>もうカレンダーに入っているかもしれません</h2>
+      <p>「${esc(r.title)}」（${esc(fmtDate(r.date))}）と同じ日に、似た予定があります。</p>
+      <ul>${evs.map(e=>`<li>${esc(when(e))} ${esc(e.summary||'（題名なし）')}</li>`).join('')}</ul>
+      <div class="row"><button class="btn pri" data-a="link">同じ予定なので登録しない</button><button class="btn" data-a="add">別の予定として登録する</button><button class="btn" data-a="">キャンセル</button></div>
+      <p class="hint">「登録しない」を選ぶと、カレンダーはそのままで、手帖の表示だけ「登録済み」になります。</p></div></div>`;
+    $('#modalRoot .modal').onclick=e=>{const b=e.target.closest('[data-a]');if(b){closeModal();done(b.dataset.a)}};
+  });
 }
 function gcRedirect(ids){
   if(!settings.google_client_id.trim()){toast('Google クライアントIDが未設定です（設定タブ）');return}
@@ -519,7 +552,7 @@ function gcRedirect(ids){
 /* 登録前の確認画面：題名・日付・開始時刻・所要時間・会場を直せる（直した内容は手帖の記録にも反映） */
 function gcOpen(ids){
   ids=ids.filter(id=>gcEligible(db.records[id]));
-  if(!ids.length){toast('カレンダーに入れられる予定（日付ありの予定、購入系は購入予定のもの）がありません');return}
+  if(!ids.length){toast('カレンダーに入れられる予定（日付ありの予定）がありません');return}
   const cal=settings.gcal_id?settings.gcal_id:'ファミリー カレンダー';
   const items=ids.map(id=>{const r=db.records[id];return`<div class="gcI" data-id="${esc(id)}" style="border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px">
     <div class="field"><label>題名</label><input type="text" data-f="title" value="${esc(r.title)}"></div>
@@ -552,17 +585,24 @@ async function gcSend(ids){
   if(gcBusy)return;
   ids=ids.filter(id=>gcEligible(db.records[id]));
   if(!ids.length)return;
-  gcBusy=true;let ok=0,fail=0,msg='';
+  gcBusy=true;let ok=0,linked=0,skip=0,fail=0,msg='';
   for(const id of ids){
     const r=db.records[id];
-    try{await gcPut({id,...r});db.records[id]=Object.assign({},r,{gcal_sig:gcSig(r),gcal_synced_at:nowIso(),updated_at:stampAfter(r)});ok++}
+    try{
+      const rec={id,...r},evs=await gcExists(rec)?[]:await gcSimilar(rec),a=evs.length?await gcAskSame(rec,evs):'add';
+      if(!a){skip++;continue}
+      if(a==='add')await gcPut(rec);
+      const now=db.records[id]||r;   // 待っている間に同期で新しくなっていることがある
+      db.records[id]=Object.assign({},now,{gcal_sig:gcSig(r),gcal_synced_at:nowIso(),updated_at:stampAfter(now)});
+      a==='add'?ok++:linked++;
+    }
     catch(e){fail++;msg=e.message;if(e.message==='auth')break}
     await new Promise(f=>setTimeout(f,150));
   }
-  gcBusy=false;if(ok)save();render();
+  gcBusy=false;if(ok||linked)save();render();
   if(msg==='auth'){toast('カレンダーの認証が切れました。もう一度押してください',4000);try{sessionStorage.removeItem(GC_TOKKEY)}catch(e){}}
   else if(fail)toast(`カレンダーに${ok}件登録、${fail}件失敗：${msg}`,9000);
-  else toast(`ファミリー カレンダーに${ok}件登録しました`);
+  else toast([ok&&`ファミリー カレンダーに${ok}件登録しました`,linked&&`${linked}件は今ある予定を使います`,skip&&`${skip}件は登録しませんでした`].filter(Boolean).join('。'));
 }
 function gcStartup(){
   let ids=null;try{ids=JSON.parse(localStorage.getItem(GC_PEND)||'null');localStorage.removeItem(GC_PEND)}catch(e){}
@@ -1132,7 +1172,7 @@ function renderSettings(m){
     <p class="hint">「JSONを読み込む」は統合です（同じ公演は新しい更新が優先され、既存の記録の空欄だけ補完します）。「JSONで完全上書き」は初回の移行用で、ファイル内の公演を、面白さの点数以外は手元の内容ごと置き換えます。書き出したJSONは先頭の <code>_readme</code> に項目の説明が入っているので、そのままAIに渡して分析できます。</p>
   </div>
   <div class="panel"><h2>Google カレンダー連携</h2>
-    <p class="hint">予定（公演系で日付ありのもの。購入系は対象外）を、ファミリー カレンダーに登録します。一覧と「直近の予定」の「📅 カレンダーに追加」ボタン、または下のボタンで一括登録できます。時刻が入っていれば所要時間（初期値${GC_MIN}分）の予定、なければ終日の予定になります。登録の前に、内容を確認・修正する画面が出ます。何度押しても重複せず、変更があれば「カレンダーを更新」で上書きされます。初回は Google の確認画面でカレンダーの権限を許可してください。</p>
+    <p class="hint">予定（日付ありのもの。購入済みの持ち帰り・Web謎も含む）を、ファミリー カレンダーに登録します。一覧と「直近の予定」の「📅 カレンダーに追加」ボタン、または下のボタンで一括登録できます。時刻が入っていれば所要時間（初期値${GC_MIN}分）の予定、なければ終日の予定になります。登録の前に、内容を確認・修正する画面が出ます。何度押しても重複せず、変更があれば「カレンダーを更新」で上書きされます。初回は Google の確認画面でカレンダーの権限を許可してください。</p>
     <div class="field"><label>登録先カレンダーID（空欄＝ファミリー カレンダー）</label><input type="text" id="gcId" value="${esc(settings.gcal_id||'')}" placeholder="${esc(GC_DEFAULT_ID)}"></div>
     <div class="row"><button class="btn" id="gcalAll">📅 未登録の予定をまとめてカレンダーに追加</button></div>
   </div>
